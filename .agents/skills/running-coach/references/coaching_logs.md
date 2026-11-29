@@ -4,6 +4,81 @@
 
 ---
 
+### Date: November 29, 2026 — morning long run
+**17.03 km distance record with 7 km sustained controlled-hard running**
+
+**Source facts**
+- [FACT — Zepp] Sun 06:54 IST; Amazfit T-Rex 3 Pro (48 mm). 17.03 km, 2:07:37.74 workout time, 7:29/km average pace, 7:30/km GAP, 169 bpm average HR, 156 spm average cadence, 1821 estimated kcal, optimum pace 5:52/km. Farthest distance record. Device-estimated LT 183 bpm / 6:58/km; not a measured threshold. [FACT — Strava] Peak 192 bpm; HR zones based on configured max 206: Z1 0–134 5%, Z2 135–167 28%, Z3 168–183 44%, Z4 184–200 23%, Z5 displayed >201 0%. Percentages rounded; no exact durations.
+- [FACT — athlete] Mild discomfort/mild pain in medial right calf for ~5 minutes during easy phase, briefly returned late as discomfort. Athlete suspects foot placement; cause unconfirmed. Middle block breathing controlled hard, able to speak sentences with effort. Slower finish intentional but legs became substantially fatigued/heavy, with conscious effort to maintain cadence at times; breathing returned to comfortable and remained normal. Numeric RPE, immediate post-run calf status and next-morning response not supplied.
+- [FACT — athlete fueling] 500 ml water with Fast&Up hydration tablet, one 45g caffeinated gel split in halves at 36 and 70 minutes. Actual carbohydrate mass, caffeine and sodium doses, pre-run food/fluid and body weights not supplied. Shoe for this specific run not explicitly confirmed.
+- Sources: Zepp screenshots 25374.png / 25373.png / 25371.png (includes Strava HR view), Intervals.icu timeline screenshot image.png, athlete follow-up in chat. No raw FIT/GPX, verified weather, exact course or numerical power series.
+
+**Zepp full-kilometre splits**
+
+| Km | Pace | GAP | Exact lap time | Avg HR | Cadence (spm) | Step length (cm, inferred) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 9:21 | 9:26 | 9:21.08 | 132 | 142 | 74 |
+| 2 | 8:45 | 8:48 | 8:45.17 | 141 | 150 | 75 |
+| 3 | 7:57 | 7:58 | 7:57.54 | 152 | 153 | 81 |
+| 4 | 7:53 | 7:53 | 7:53.74 | 158 | 151 | 83 |
+| 5 | 7:36 | 7:37 | 7:36.19 | 164 | 156 | 84 |
+| 6 | 7:03 | 7:02 | 7:03.11 | 169 | 159 | 88 |
+| 7 | 6:26 | 6:28 | 6:26.75 | 176 | 163 | 94 |
+| 8 | 6:22 | 6:36 | 6:22.48 | 177 | 163 | 95 |
+| 9 | 6:24 | 6:17 | 6:24.28 | 184 | 163 | 95 |
+| 10 | 6:26 | 6:15 | 6:26.71 | 188 | 166 | 93 |
+| 11 | 6:30 | 6:30 | 6:30.27 | 188 | 164 | 93 |
+| 12 | 6:47 | 6:49 | 6:47.94 | 188 | 161 | 91 |
+| 13 | 6:34 | 6:37 | 6:34.77 | 188 | 160 | 94 |
+| 14 | 8:10 | 8:04 | 8:10.70 | 178 | 152 | 80 |
+| 15 | 8:47 | 8:42 | 8:47.21 | 174 | 151 | 75 |
+| 16 | 8:14 | 8:17 | 8:14.81 | 175 | 153 | 79 |
+| 17 | 8:00 | 8:18 | 8:00.58 | 176 | 154 | 80 |
+
+[CALCULATED] 17 full laps sum to 2:07:23.33; workout summary leaves 14.41s and rounded residual distance ~0.03km. Preserve displayed summary and lap values without forcing reconciliation.
+
+| Phase | Distance | Lap time | Pace/km | Time-weighted lap HR |
+| --- | ---: | ---: | ---: | ---: |
+| Progressive opening | 6 km | 48:36.83 | 8:06 | 151.5 |
+| Controlled-hard block | 7 km | 45:33.20 | 6:30 | 184.2 |
+| Intentional slower finish | 4 km | 33:13.30 | 8:18 | 175.7 |
+
+**Intervals.icu corroboration (separate boundaries; rounded durations/distances)**
+
+| Lap | Time | Pace | Avg HR | Min HR | Max HR | Displayed cadence (rpm) | Distance (m, approx) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 9:24 | 9:20 | 132 | 96 | 142 | 74 | 1000 |
+| 2 | 8:42 | 8:45 | 141 | 135 | 148 | 76 | 994 |
+| 3 | 8:00 | 7:58 | 151 | 145 | 159 | 77 | 1000 |
+| 4 | 7:48 | 7:53 | 158 | 149 | 165 | 77 | 989 |
+| 5 | 7:48 | 7:37 | 163 | 160 | 169 | 78 | 1020 |
+| 6 | 7:06 | 7:03 | 169 | 158 | 177 | 80 | 1000 |
+| 7 | 6:00 | 6:23 | 175 | 168 | 180 | 82 | 938 |
+| 8 | 6:48 | 6:24 | 176 | 171 | 181 | 82 | 1060 |
+| 9 | 6:24 | 6:24 | 184 | 178 | 191 | 82 | 1000 |
+| 10 | 6:21 | 6:27 | 187 | 183 | 192 | 83 | 984 |
+| 11 | 6:33 | 6:30 | 187 | 186 | 191 | 82 | 1000 |
+| 12 | 6:27 | 6:50 | 187 | 185 | 191 | 81 | 943 |
+| 13 | 6:54 | 6:34 | 187 | 182 | 191 | 80 | 1050 |
+| 14 | 8:06 | 8:12 | 178 | 172 | 184 | 77 | 988 |
+| 15 | 8:51 | 8:46 | 174 | 171 | 178 | 76 | 1000 |
+| 16 | 8:12 | 8:16 | 175 | 171 | 179 | 77 | 992 |
+| 17 | 8:09 | 8:00 | 176 | 166 | 182 | 78 | 1010 |
+
+Intervals.icu cadence is consistent with half-cadence reporting (e.g. 83 rpm ≈166 spm); do not merge these laps as identical to Zepp. Lap 10–13 average HR 187 bpm throughout (~26min); peaks 192/191/191/191. Intervals.icu displays 100% intensity and Z5 in those laps, likely relative to its configured HR threshold (~187–188, inferred, not verified), not proof of VO2max effort. Purple power trace rises through the middle and drops in final phase; no trustworthy per-lap mean power displayed, 259 W is a cursor value; altitude trace broadly flat. Cannot calculate power/HR decoupling or precise threshold from screenshot.
+
+**Coaching assessment — observations, interpretation, confidence, alternatives, action, validation**
+1. [INFERENCE — high] Distance milestone: compared with Oct 26 16km / 2:20:29 / 8:47/km / HR165 / cadence151, today's run is 1.03km longer, 12:51 shorter and displayed pace 78s/km faster, HR +4, cadence +5. This is improved recorded performance, not matched-effort proof of improved economy; conditions, pacing and fatigue differ. Recover first; validate future easy aerobic economy under comparable conditions.
+2. [INFERENCE — moderate] Near-HM-specific work: km 7–9 19:13.51 @6:24.5/km, time-weighted HR179; km 10–13 26:19.69 @6:34.9/km, HR188. HR plateau with slightly slower pace and controlled-hard speech supports sustained challenging effort, not confirmed LT or physiological steady state. Km3 vs km17: 7:57 vs 8:00, HR152 vs176, cadence153 vs154, step length81 vs80cm; substantial accumulated stress. Prior tempo, HR lag, heat, hydration, caffeine, optical sensor and route differences are alternatives. Validate race rhythm only after symptom-free recovery; do not chase HR targets.
+3. [INFERENCE — moderate] Late muscular endurance was the athlete's reported main limiter; cardiovascular stress also significant during quality. Cadence peaked 166 at km10 and fell to160 at km13; slower finish was intentional so cadence drop is not entirely fatigue. No forced turnover or foot strike change. Validate with symptom-free recovery, natural gait and later comparable runs.
+4. [HYPOTHESIS — moderate] Recurrent medial right calf symptoms may reflect load intolerance; footwear, foot placement, surface and prior fatigue are possible contributors, not diagnoses. Nov28 similar symptoms and Nov17 walking pain increase concern. Rest from running/heavy leg loading at least 48h; assess pain-free walking/stairs, strength/mobility and next-day response; sports physiotherapy assessment before faster work/racing. Stop with recurrent pain or gait change. Urgent assessment for unexplained unilateral swelling/warmth/redness or persistent worsening pain; emergency care for chest pain or sudden breathlessness.
+5. [CALCULATED / HYPOTHESIS] Intake ~235ml/hour. If gel contains 45g carbohydrate, ~21g/h; packet weight alone does not establish carbohydrate content. Historical Oct26 sweat rate ~770ml/h implies illustrative 1.64L sweat loss and 1.14L net deficit only if same conditions/rate. No actual deficit measured today. Insufficient fueling/hydration may contribute to fatigue but cannot isolate cause; practice ~35–45g carbohydrate/h and ~400–600ml fluid/h adjusted to tolerance, thirst, conditions and sweat rate; verify labels and pre/post weight in future sessions.
+6. [CALCULATED] Nov22–28 recorded 25.80km; Nov23–29 rolling seven days 37.25km (6.04+9.17+5.01+17.03); Nov26–29 31.21km; Nov28 evening + Nov29 morning 22.04km. Week19 starts Nov29, currently 17.03km. Large acute load after recurring symptoms; no make-up mileage.
+
+**HM implications / forward decision (recommendations, not completed activity):** 17.03km and >2h time-on-feet demonstrated, but not a pain-free easy long run. Seven consecutive km at ~6:30/km is encouraging, not validation of 21.1km at sub-2:10 pace (~6:09.7/km). Provisional coaching estimate 2:20–2:30 conditional on healthy calves, not a calibrated forecast; sub-2:10 remains stretch. No further peak-distance session needed. Rest Nov30–Dec1; short easy run Dec2 only if recovered; Dec5 10K controlled and conditional on calf assessment; Dec9 goal-pace blocks and Dec12 shorter easy long run only if preceding recovery and calf function support them. Reassess race readiness; avoid aggressive mileage, pace tests or heavy legs while symptoms recur. No change to established physiological HR zones based solely on device estimates.
+
+---
+
 ### Date: November 28, 2026 — evening run
 **5.01 km recovery run — Nov 28; transient medial right-calf symptoms after travel and footwear change**
 
