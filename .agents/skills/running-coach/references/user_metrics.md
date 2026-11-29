@@ -103,7 +103,8 @@
 | **5K Previous Baseline** | 29:07 (5:49/km) | Avg 187 BPM | Aug 28, 2026 | 32.2 | Broke 30:00 barrier. Negative split: 6:05 opening to 5:06 final km. |
 | **3.5K Tempo** | 19:32 (5:35/km) | 185 BPM | Jul 17, 2026 | — | Hard sustained effort. |
 | **400m Interval (fastest)**| 1:51 (4:36/km) | Peak 182 | Jul 8, 2026 | — | 6x400m session rep. |
-| **16.0km Long Run (LSD)** | **2:20:29 (8:47/km)** | Avg 165 BPM (Max 188) | Oct 26, 2026 | ~30.0 | 🏁 **LONGEST RUN IN MACROCYCLE.** 16.001 km continuous time-on-feet (140 mins). Negative split back half (Km 11–15: 42:24, 8:29/km, HR 175 avg). Stride capped at 0.75m avg (zero overstriding). Empirical sweat rate 770 ml/hr. Heavy kinetic chain fatigue post-run. |
+| **17.03km Long Run — Current distance record** | **2:07:37.74 workout time (7:29/km watch)** | Avg 169 BPM (Max 192, Strava) | Nov 29, 2026 | — | 7km continuous controlled-hard block in 45:33.20 @6:30/km, HR ~184; brief recurrent medial right-calf discomfort and substantial late leg fatigue. Not a pain-free LSD or validated HM race-pace test; see coaching log. |
+| **16.0km Long Run (LSD)** | **2:20:29 (8:47/km)** | Avg 165 BPM (Max 188) | Oct 26, 2026 | ~30.0 | 🏁 **Previous longest run in macrocycle (superseded Nov 29).** 16.001 km continuous time-on-feet (140 mins). Negative split back half (Km 11–15: 42:24, 8:29/km, HR 175 avg). Stride capped at 0.75m avg (zero overstriding). Empirical sweat rate 770 ml/hr. Heavy kinetic chain fatigue post-run. |
 | **12.4km LSD** | 1:53:18 (9:08/km) | 147 BPM | Jul 12, 2026 | — | High aerobic discipline, but volume overreach (target was 8 km). |
 
 ### Current Performance Update (November 6, 2026)
