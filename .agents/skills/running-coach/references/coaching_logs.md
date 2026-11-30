@@ -4,6 +4,35 @@
 
 ---
 
+### Date: November 30, 2026 — morning calf recovery check-in
+**Next-morning response after Nov 29 17.03 km long run — improving, but not cleared for running**
+
+**[FACT — athlete self-report, prompted MCQ]**
+| Indicator | Report |
+| --- | --- |
+| Immediately after waking | Moderate stiffness |
+| Current calf pain | 0/10 — no pain |
+| Side | Both calves |
+| Location | Generalised calf soreness |
+| Sensation | Tightness |
+| Normal walking | Mild awareness without pain |
+| Climbing stairs | Muscular fatigue only |
+| Nov 29 evening | General muscular fatigue |
+| Change since yesterday | Slightly better |
+| Unusual symptoms | None reported |
+
+**[FACT / CALCULATED — context]** Nov 28: 5.01 km recovery run with transient lower medial RIGHT calf strain sensation in km 2–3, absent by km 4–5 and afterward. Nov 29: 17.03 km / 2:07:37.74 with a 7 km controlled-hard block (45:33.20 at ~6:30/km), brief medial right calf discomfort in easy opening and again late, substantial late-run leg fatigue. Combined 22.04 km across consecutive sessions; Nov 23–29 rolling recorded distance 37.25 km. Nov 17 history includes medial right calf walking discomfort (2/10). Today's report is not a new workout; no additional distance is recorded. No exam or objective calf-strength test has been performed.
+
+**Assessment (observed data, interpretation, confidence, alternatives, action, validation):**
+- [INFERENCE — moderate] Bilateral diffuse tightness, no current pain, pain-free walking with mild awareness and slight improvement are compatible with post-exercise muscle fatigue/possible delayed-onset muscle soreness (DOMS). This is reassuring relative to focal walking pain, but does not establish a diagnosis or full tissue recovery. Residual local load intolerance and normal post-run fatigue may coexist. DOMS can peak 24–72 hours after unfamiliar/demanding exercise.
+- [INFERENCE — moderate] Today's symptom pattern is distinct from the recurrent lower-medial right-calf discomfort on Nov 28/29; the focal symptom is not currently reported but running-specific loading tolerance remains unverified. Moderate morning stiffness and fatigue on stairs justify an AMBER (recovering, improving) training classification—not a quantified injury probability or medical clearance.
+- [ACTION] Maintain Nov 30–Dec 1 rest from running, heavy lower-body loading, speed and plyometrics. Normal gentle pain-free walking and ankle mobility as tolerated; avoid aggressive stretching or direct deep calf massage. Reassess Dec 1 first steps, stiffness, focal pain, walking/stairs and swelling; do not repeatedly provoke symptoms with tests. With normal symptom-free daily function, full comfortable movement and restored calf strength (ideally sports-physio assessed), consider a short flat fully conversational 20–25 min run/walk no earlier than Dec 2; stop if focal pain returns, symptoms increase or gait changes; check the subsequent morning. No makeup mileage.
+- [ACTION / VALIDATION] Given recurrent right-sided symptoms, recommend a sports physiotherapy assessment before faster work or Dec 5 10K participation. The race remains conditional on recovery and a successful easy return with no next-day flare; skip if unresolved. Seek urgent assessment for new unexplained unilateral swelling/warmth/discoloration or worsening significant calf pain; emergency care for sudden breathlessness or chest pain.
+
+Clinical background: [NHS calf strain advice](https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/calf-strain), [DOMS time course](https://pmc.ncbi.nlm.nih.gov/articles/3495577/), [NHS DVT warning signs](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/). No diagnosis or confirmation of tissue healing.
+
+---
+
 ### Date: November 29, 2026 — morning long run
 **17.03 km distance record with 7 km sustained controlled-hard running**
 
