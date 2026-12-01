@@ -85,13 +85,19 @@
 
 ---
 
+## Cross-Training Log (non-running; excluded from all running mileage totals)
+
+- **2026-12-01 — Indoor cycling, 21:27 IST:** 16.35 km device-reported cycling distance; workout time **00:38:06.92**, 25.75 km/h average speed, 148 bpm average / 170 bpm maximum HR, estimated 451 kcal, Zepp training load 110, aerobic training effect 3.1 / anaerobic 0.1. **RPE 4–5/10 (moderate); athlete reports right calf completely normal during and after cycling, no limiting factor, and could continue much longer.** Next-morning response pending. No power, resistance or cadence supplied. This contributes ~38 minutes of aerobic cross-training, **0 km running**, not a validated running-equivalent distance. See Dec 1 evening coaching log for HR zones and lap data.
+
+---
+
 ## Weekly Volume Summary
 
 > **Data quality note (Oct 24):** Week 13 uses the *provisional sum of transcribed splits* for Oct 23. The watch-summary alternative is 18.82 km. Confirm against an original Zepp export/screenshot before treating 19.82 km as verified actual mileage.
 
 | Week | Dates (Sun – Sat) | Volume | Summary & Key Workouts |
 | :--- | :--- | :--- | :--- |
-| Week 19 (Race week; recorded to date) | Nov 29 – Dec 5, 2026 | 17.03km confirmed through Nov 29 | Nov 29 distance record, including 7km controlled-hard @ 6:30/km. Brief recurring right medial calf symptoms and substantial late leg fatigue; no make-up mileage. Recovery and assessment before further running or Dec 5 race. |
+| Week 19 (Race week; recorded to date) | Nov 29 – Dec 5, 2026 | 17.03km running confirmed through Dec 1 | Nov 29 distance record, including 7km controlled-hard @ 6:30/km. Brief recurring right medial calf symptoms and substantial late leg fatigue. Dec 1: 38:06.92 indoor cycling, RPE 4–5, calf normal during/after; cross-training minutes only (no added running km). Next-morning response pending. No make-up mileage; recovery and assessment before further running or Dec 5 race. |
 | Week 18 (Symptom-led return) | Nov 22 – 28, 2026 | 25.80km recorded | Nov 22 5.58km progression; Nov 24 6.04km progression; Nov 26 9.17km progressive tempo; Nov 28 5.01km recovery at HR 143 with brief medial right calf discomfort resolving during km 4–5 and at follow-up. |
 | Week 17 (Return-to-running; partial) | Nov 15 – 21, 2026 | 5.03km confirmed through Nov 20 | Nov 17 right lower-inner calf pain while walking 2/10 despite Nov 15–16 rest. Fri Nov 20 5.03km / 42:18.48, avg HR 153/max 169, effortless breathing and pain-free by athlete report. Other runs Nov 15–21 unreported, not assumed zero. No make-up mileage; next day symptom status pending. Planned 15km Nov 22 should not proceed; conditional 6–7km easy subject to pain-free normal walking/stairs/raises and next-morning response. |
 | Week 16 (Intended consolidation; recorded actuals) | Nov 8 – 14, 2026 | ~33.29km recorded through Nov 14 | Nov 8 easy 6.52km + Nov 10 variable-pace quality 8.01km + Nov 13 separate warm-up 2.00km and intervals ~6.62km + Nov 14 10.14km with controlled 3.01km steady block @ 6:37/km. Prior Nov 14 rest recommendation was not followed; run is confirmed, other unreported activity is not assumed rest. Approximate total reflects rounded Nov 13 distances. Nov 14 middle block felt controlled with comfortable breathing, not another confirmed maximal effort. Intended mileage reduction was not achieved. Rest Nov 15 recommended, then short easy return guided by leg/function and next-morning response; no make-up mileage. |

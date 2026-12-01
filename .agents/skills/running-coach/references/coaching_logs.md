@@ -4,6 +4,41 @@
 
 ---
 
+### Date: December 1, 2026 — evening indoor cycling
+**Moderate aerobic cross-training; normal right calf during and after cycling**
+
+**[FACT — Zepp screenshots]** Tue 21:27 IST, Amazfit T-Rex 3 Pro (48mm): indoor cycling, 16.35 km device-reported distance, 38:06.92 workout time, 25.75 km/h avg speed, 148 bpm avg / 170 bpm max, estimated 451 kcal, training load 110, aerobic training effect 3.1 (Good), anaerobic 0.1 (No effect). No measured power, resistance setting, cadence, raw telemetry or verified calibration supplied.
+
+| Zepp HR zone | Device range (bpm) | Duration | Device-displayed % |
+| --- | --- | ---: | ---: |
+| Z1 | 118–147 | 12:07 | 31% |
+| Z2 | 148–162 | 17:46 | 46% |
+| Z3 | 163–174 | 5:12 | 13% |
+| Z4 | 175–191 | 0:00 | 0% |
+| Z5 | 192–205 | 0:00 | 0% |
+
+Zone durations total 35:05, leaving ~3:02 unclassified/below shown zones. Recomputed from total time: Z1+Z2 ~78.4%, Z3 ~13.6%; Z2+Z3 22:58. Device zones are not verified cycling-specific physiological thresholds. Screenshot HR curve suggests a gradual rise during ~0–10 min, sustained ~155–165 bpm during ~10–30 min and reduction to ~125–140 bpm during final ~8 min. Phase purpose inferred, not athlete-confirmed; no numerical cardiac-drift estimate valid without stable power/resistance or raw data.
+
+| Lap | Duration | Avg HR (bpm) | Estimated kcal |
+| --- | ---: | ---: | ---: |
+| 1 | 30:03.75 | 151 | 365 |
+| 2 | 08:03.16 | 138 | 86 |
+
+Laps total 38:06.91 (0.01s rounding difference from workout summary).
+
+**[FACT — athlete self-report]** Right calf completely normal during and after cycling; moderate RPE 4–5/10; no limiting factor and could continue much longer. Next-morning response, objective calf strength, and running-specific impact tolerance remain unverified. This evening's report follows the morning report of mild waking stiffness and focal awareness with normal walking/stairs and 0/10 pain.
+
+**Coaching assessment**
+- [INFERENCE — high] Moderate continuous aerobic cross-training with meaningful recorded cardiovascular load (3.1 aerobic effect); well tolerated subjectively and no calf symptoms during/after. Good intensity control, reserve and reduced ground impact relative to another run; not passive rest.
+- [INFERENCE — moderate] Cycling is a promising supplementary aerobic modality while running load is limited by lower-leg tolerance. Transfer to running-specific durability, economy, race pace and threshold is not demonstrated by this one ride. Indoor speed and distance depend on bike calibration/resistance.
+- [LIMITATIONS] Moderate HR rise may reflect ramped resistance/effort, heat, hydration, fatigue or normal HR kinetics; no quantified decoupling or VO2max/threshold inference. Device training load/effect and calories are estimates. Rating in chat revised from 8.5/10 to 9.5/10 after subjective feedback; qualitative coach rating, not physiological measurement.
+- [ACTION] Log 38 minutes as aerobic cross-training; **do not add cycling distance to running mileage**. Maintain recovery focus before Dec 5 10K, no additional hard or longer cycling before race. Reassess stiffness, focal awareness and function tomorrow morning. Prior conditional return-to-running and race criteria remain in effect; symptom-free cycling does not establish readiness for running or racing. Longer term, after race/recovery and if tolerated, consider 1–2 moderate seated sessions/week, initially 30–45 min, effort RPE 3–5; avoid forcing running-derived HR bands on cycling.
+- [VALIDATION] Check next-morning calf response; later compare repeat rides at known power/resistance/cadence and similar conditions, including HR and RPE. Record continued graded running tolerance separately.
+
+Sources: two Zepp screenshots supplied by athlete (25717.png and Screenshot_20261201-221132.png); athlete's subsequent feedback in chat.
+
+---
+
 ### Date: December 1, 2026 — morning calf recovery check-in
 **48-hour response after Nov 29 long run — significantly improved; residual right medial calf awareness**
 
