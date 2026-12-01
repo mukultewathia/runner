@@ -4,6 +4,35 @@
 
 ---
 
+### Date: December 1, 2026 — morning calf recovery check-in
+**48-hour response after Nov 29 long run — significantly improved; residual right medial calf awareness**
+
+**[FACT — athlete self-report, prompted MCQ]**
+| Indicator | Nov 30 | Dec 1 |
+| --- | --- | --- |
+| Waking stiffness | Moderate | Mild |
+| Current pain | 0/10 | 0/10 |
+| Side affected | Both | Right |
+| General sensation | Tightness | Completely normal |
+| Normal walking | Mild awareness without pain | Completely normal |
+| Stairs | Muscular fatigue only | Completely normal |
+| Previously affected lower-inner right calf | Not separately rated; general bilateral soreness | Mild awareness |
+| Visible changes/unusual symptoms | None reported | None reported |
+| Change relative to previous morning/day | Slightly better | Significantly better |
+
+[FACT] Athlete reports normal general sensation concurrently with mild localized right calf awareness; preserve both, rather than treating the calf as entirely asymptomatic. No new run logged since Nov 29 in past_runs.md; Nov 30/Dec 1 actual non-running activity and objective calf strength/range of motion not established by this questionnaire.
+
+**Coaching assessment (observation, interpretation, confidence, alternatives, action, validation):**
+- [INFERENCE — high] Self-reported daily function and morning stiffness have improved relative to Nov 30: pain remains absent; walking/stairs now normal. General post-run muscular fatigue appears substantially reduced. Improvement does not establish resolution of local symptoms or tissue healing.
+- [INFERENCE — moderate] Residual mild focal awareness is relevant given recurrent medial right-calf symptoms during Nov 28 (5.01 km recovery) and Nov 29 (17.03 km progressive long run including 7 km controlled-hard; 22.04 km combined), plus Nov 17 walking discomfort. Could reflect residual fatigue/local sensitivity or load intolerance; no examination or clinical diagnosis. Training flag AMBER — approaching green, not a quantified recovery percentage or medical clearance.
+- [ACTION] Continue rest from running/heavy lower-body loading today, Dec 1; gentle normal walking and ankle mobility as comfortable. No strides, hills, intervals, deep calf massage or make-up mileage. Recommend sports-physiotherapy review given recurrent focal symptoms, particularly before racing.
+- [ACTION / VALIDATION] Dec 2 earliest conditional short return: only if morning stiffness and focal awareness have resolved, normal/brisk walking and stairs remain symptom-free, ankle movement is full and pain-free, calf strength is restored (ideally assessed by physiotherapist), and no new swelling/skin changes. 5 min walk + 10–15 min flat fully conversational easy jog/run-walk + 5 min walk (20–25 min total). Stop if focal awareness recurs, pain develops/worsens, or gait changes. Defer if any criteria unmet; reassess that evening and next morning before progressing. No proof of race readiness from one easy outing.
+- [ACTION] Dec 5 10K remains conditional; do not undertake race on residual/recurrent focal symptoms or without restored calf capacity and symptom-free graded return including next-day response. Prefer sports-physio assessment before deciding; no PB effort while recovering. Seek urgent care for unexplained unilateral swelling, warmth, redness or worsening significant pain; emergency care for chest pain or sudden breathlessness.
+
+Sources for general clinical guidance: [NHS calf strain return criteria](https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/calf-strain), [return to activity guidance](https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/return-to-activity-or-sport-after-injury/), [DVT warning signs](https://www.nhsinform.scot/illnesses-and-conditions/blood-and-lymph/deep-vein-thrombosis/). No diagnosis or confirmation of tissue recovery.
+
+---
+
 ### Date: November 30, 2026 — morning calf recovery check-in
 **Next-morning response after Nov 29 17.03 km long run — improving, but not cleared for running**
 
