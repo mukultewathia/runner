@@ -4,6 +4,44 @@
 
 ---
 
+### Date: December 2, 2026 — morning recovery jog
+**3.15 km continuous easy jog — encouraging symptom-free return-to-running response**
+
+**[FACT — Zepp screenshots]** Wed 07:46 IST, Amazfit T-Rex 3 Pro (48mm): 3.15km, 27:44.35 workout time, 8:47/km average pace, 8:46/km GAP, 152 bpm average / 167 bpm maximum HR, 148 spm average cadence, 341 estimated kcal. No raw FIT/GPX, verified weather, precise route, or measured power supplied.
+
+**[FACT — athlete follow-up]** Continuous slow jogging (not walking or run-walk); calves completely fresh; breathing effortless conversation. Numeric RPE, pre-run functional testing, and evening/next-morning response not supplied.
+
+| Km | Pace | GAP | Exact lap time | Avg HR (bpm) | Cadence (spm) | Step length (cm, inferred) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 8:55 | 8:56 | 8:55.55 | 143 | 146 | 76 |
+| 2 | 8:46 | 8:45 | 8:46.40 | 155 | 149 | 76 |
+| 3 | 8:42 | 8:41 | 8:42.26 | 160 | 150 | 76 |
+| Partial (~0.15km, rounded) | 8:29 | 9:41 | 1:20.13 | 162 | 152 | 77 |
+
+Exact lap times total 27:44.34 (0.01s difference from summary); retain displayed pace and rounded distance independently.
+
+| Zepp HR zone | Device range (bpm) | Duration | Displayed % |
+| --- | --- | ---: | ---: |
+| Z1 | 118–147 | 6:35 | 23% |
+| Z2 | 148–162 | 19:58 | 71% |
+| Z3 | 163–174 | 0:53 | 3% |
+| Z4 | 175–191 | 0:00 | 0% |
+| Z5 | 192–205 | 0:00 | 0% |
+
+[CALCULATED] Z1+Z2 26:33 (~95.7% of total workout); listed zones total 27:26, leaving ~18s below/unclassified. Compared with Dec 1 evening cycling (38:06.92, HR 148), combined workout time 65:51.27, Z1+Z2 56:26, weighted average HR ~150; recovery interval from estimated cycling end to run start ~9h41. Cycling distance excluded from running mileage. This is not a continuous endurance session.
+
+**Coaching assessment**
+- [INFERENCE — high] Successfully completed a short continuous easy run with no reported calf limitation and effortless speech. Qualitative coaching rating 9.5/10 for recovery-session objectives, not a physiological measurement. Symptom-free cycling Dec 1 followed by symptom-free easy jogging Dec 2 supports improving impact tolerance relative to Nov 28–29. Does not establish tissue healing, restored strength, or tolerance to race intensity.
+- [INFERENCE — moderate] HR rose 17 bpm from km1 to km3 while pace increased by 13s/km (km2 to km3 +5 bpm / 4s/km faster). Warm-up kinetics, modest acceleration, fatigue from cycling, temperature, hydration and optical HR uncertainty are plausible contributors. No valid quantified cardiac drift from this short variable-pace run. Effortless conversation supports easy intensity; no change to established HR/pace zones.
+- [COMPARISON] Nov 20 5.03km @8:24/km HR153, pain-free and effortless breathing; Nov 28 5.01km @9:18/km HR143, mild transient medial right-calf symptoms; Dec 2 3.15km @8:47/km HR152, calves fresh. Broadly consistent recorded easy-run HR/pace; differing conditions/durations preclude matched-effort fitness conclusions. No forced cadence/step-length changes.
+- [CALCULATED] Week 19 running volume 20.18km (Nov 29 17.03 + Dec 2 3.15); rolling Nov 26–Dec 2 logged running volume 34.36km (9.17 + 5.01 + 17.03 + 3.15); 38 min additional cross-training. No make-up mileage.
+- [ACTION / VALIDATION] Keep calf flag AMBER approaching green pending evening and next-morning response, pain-free normal daily function and restored strength/mobility. No further lower-body workout Dec 2; recovery and calf reassessment Dec 3; rest/no strenuous workout Dec 4. Sports-physio review recommended given recurrence before faster work/racing. Dec 5 10K conditional on symptom-free graded return and restored functional capacity, not a PB attempt or clearance. If focal symptoms recur, stop and reassess. Dec 20 sub-2:10 HM remains stretch; no material revision of race-time prediction from this short jog alone.
+- General return guidance: [NHS calf strain](https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/calf-strain); [NHS return-to-running programme](https://www.berkshirehealthcare.nhs.uk/advice/return-to-running-programme).
+
+Sources: athlete-supplied Zepp screenshots in Dec 2 chat, athlete's explicit follow-up confirming jogging, calf status and breathing, existing Dec 1 cycling and Nov 28–29 logs.
+
+---
+
 ### Date: December 1, 2026 — evening indoor cycling
 **Moderate aerobic cross-training; normal right calf during and after cycling**
 
