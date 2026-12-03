@@ -4,6 +4,29 @@
 
 ---
 
+### Date: December 3, 2026 — short easy run
+**2.10 km aerobic check-in — faster opening kilometres at similar lap heart rates; calf still a yellow flag**
+
+**[FACT — Strava and watch splits]** 2.10 km in 17:01 moving time (17:05 elapsed), 8:05/km, +1 m, Relative Effort 11, Amazfit T-Rex 3 Pro (48mm), ASICS Novablast 6. Approximate average HR 150 bpm, calculated by weighting the displayed lap means by lap time; session maximum HR was not verified.
+
+| Km | Pace | GAP | Lap time | Avg HR (bpm) | Cadence (spm) | Step length (cm, inferred) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 8:11 | 8:12 | 8:11.38 | 143 | 150 | 81 |
+| 2 | 7:58 | 7:58 | 7:58.80 | 156 | 151 | 82 |
+| Partial | 7:56 | 9:23 | 0:50.45 | 159 | 155 | 79 |
+
+**[FACT — athlete follow-up]** Breathing was conversational. Mild right lower-calf tightness, around 2/10 and possibly in the same spot as before, stayed about the same during this short run. Walking and brisk walking felt normal afterward. Seated calf raises and other leg work were done the previous day. The athlete notes similar tightness sometimes fades; whether it would have settled on a longer run today is unknown.
+
+**Coaching assessment**
+- **[COMPARISON]** First 2 km in 16:10.18 versus 17:41.95 on Dec 2, about 1:32 faster. Lap HR was 143/156 versus 143/155, with only a small cadence change (150/151 versus 146/149). The recorded step length was slightly longer. This is encouraging, but short duration, variable conditions and wrist HR uncertainty rule out a firm fitness conclusion or a race-pace change.
+- **[INFERENCE]** Conversational breathing supports easy effort. This is a second short impact exposure in two days, not a symptom-free run or evidence of tolerance over a 10K. Prior leg work may have contributed to tightness; the cause is unconfirmed. Keep the calf flag amber.
+- **[ACTION]** No speedwork or make-up mileage. If symptoms recur on an easy jog, slow to a walk and reassess; stop if they build, become sharp or change gait. With recurrent tightness in the same area, consider a sports-physio assessment before racing hard. No change to the half-marathon target. Week 19 running distance is 22.28 km through Dec 3.
+- General guidance: [Berkshire Healthcare NHS return-to-running programme](https://www.berkshirehealthcare.nhs.uk/advice/return-to-running-programme).
+
+Sources: Strava activity summary, athlete-supplied watch splits and athlete follow-up. Route and activity link omitted.
+
+---
+
 ### Date: December 2, 2026 — morning recovery jog
 **3.15 km continuous easy jog — encouraging symptom-free return-to-running response**
 
