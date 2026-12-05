@@ -4,7 +4,28 @@
 
 ---
 
-### Date: December 5, 2026 — 10K Fitbit armband HR readings
+### Date: December 5, 2026 — 10K workout and independent Fitbit armband HR readings
+
+**[FACT — Zepp/Amazfit screenshots]** Saturday 20:32 IST, outdoor running, Amazfit T-Rex 3 Pro (48mm): **10.01 km / 01:00:53.72 workout time / 6:04/km displayed average pace / 6:03/km GAP**, 187 bpm average HR, 157 spm average cadence, 4:44/km optimum pace and 1,001 watch-estimated kcal. Watch running lactate-threshold estimate: 187 bpm / 6:11/km (device estimate, unvalidated). Official race chip time and independent elevation data not supplied.
+
+| Km | Pace | GAP | Exact lap time | Avg HR (bpm, Amazfit) | Cadence (spm) | Step length (cm, inferred) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 6:03 | 5:59 | 6:03.85 | 161 | 156 | 105 |
+| 2 | 6:10 | 6:11 | 6:10.77 | 185 | 159 | 101 |
+| 3 | 6:04 | 6:03 | 6:04.29 | 187 | 157 | 104 |
+| 4 | 6:06 | 6:04 | 6:06.70 | 188 | 158 | 103 |
+| 5 | 5:57 | 5:59 | 5:57.57 | 189 | 159 | 105 |
+| 6 | 6:06 | 6:03 | 6:06.48 | 193 | 157 | 103 |
+| 7 | 6:01 | 6:00 | 6:01.75 | 193 | 157 | 105 |
+| 8 | 6:06 | 6:07 | 6:06.83 | 191 | 156 | 104 |
+| 9 | 6:21 | 6:19 | 6:21.89 | 193 | 154 | 101 |
+| 10 | 5:50 | 5:52 | 5:50.39 | 194 | 154 | 110 |
+
+**[CALCULATED — watch lap times]** Full 10.00 km: 1:00:50.52 (~6:05.05/km); first 5 km 30:23.18 (~6:04.64/km), second 5 km 30:27.34 (~6:05.47/km), positive split 4.16s. The ten lap times total 3.20s less than the displayed workout time; rounded residual distance ~0.01km. Keep displayed pace and precise splits as distinct source measurements.
+
+**[FACT — athlete feedback]** RPE 8–9 (very hard); only a few words during km 6–9; perceived reserve of another 3–5km at 6:05/km (not demonstrated); increasing tightness/fatigue in right lower calf; slowing in km 9 attributed to breathing/cardiovascular fatigue. Immediate post-run and next-morning calf status unreported.
+
+Watch sources: `Screenshot_20261205-213758.png` (summary), `26151.png` (lap table). Fitbit summary retained below; recordings have different time bins and are not point-by-point aligned.
 
 **[FACT — athlete-supplied Fitbit armband TCX summary screenshot]** Independent HR recording worn during the 10K. Screenshot reports 61:00, 1,426 individual HR readings, minimum **109 bpm**, sample-average **189.1 bpm**, maximum **199 bpm**.
 
