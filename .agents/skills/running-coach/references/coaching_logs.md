@@ -4,6 +4,28 @@
 
 ---
 
+### Date: December 5, 2026 — 10K Fitbit armband HR readings
+
+**[FACT — athlete-supplied Fitbit armband TCX summary screenshot]** Independent HR recording worn during the 10K. Screenshot reports 61:00, 1,426 individual HR readings, minimum **109 bpm**, sample-average **189.1 bpm**, maximum **199 bpm**.
+
+| Time (min) | Min HR (bpm) | Max HR (bpm) | Avg HR (bpm) |
+| --- | ---: | ---: | ---: |
+| 0–6 | 109 | 186 | 172.5 |
+| 6–12 | 181 | 188 | 184.6 |
+| 12–18 | 182 | 189 | 186.5 |
+| 18–24 | 185 | 190 | 188.1 |
+| 24–30 | 187 | 192 | 189.8 |
+| 30–36 | 189 | 195 | 191.6 |
+| 36–42 | 193 | 197 | 194.6 |
+| 42–48 | 192 | 196 | 194.4 |
+| 48–54 | 191 | 197 | 194.4 |
+| 54–60 | 193 | 199 | 195.2 |
+| 60–61 | 195 | 197 | 196.1 |
+
+Source: athlete-supplied screenshot `26174.png` of TCX-derived Fitbit summary. Averages are sample-based as reported in the screenshot; the raw TCX and sample timestamps were not supplied in this conversation. Fitbit readings are retained separately from Amazfit readings.
+
+---
+
 ### Date: December 3, 2026 — short easy run
 **2.10 km aerobic check-in — faster opening kilometres at similar lap heart rates; calf still a yellow flag**
 
