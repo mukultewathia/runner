@@ -45,6 +45,60 @@ Watch sources: `Screenshot_20261205-213758.png` (summary), `26151.png` (lap tabl
 
 Source: athlete-supplied screenshot `26174.png` of TCX-derived Fitbit summary. Averages are sample-based as reported in the screenshot; the raw TCX and sample timestamps were not supplied in this conversation. Fitbit readings are retained separately from Amazfit readings.
 
+
+**[FACT — additional Amazfit recovery and zone screenshot `26194.png`; athlete confirms sitting throughout recovery]**
+
+| Time after workout | HR (bpm) | Reduction from finish (bpm) |
+| --- | ---: | ---: |
+| Finish / 0:00 | 197 | 0 |
+| 1:00 | 182 | 15 |
+| 2:00 | 145 | 52 |
+| 3:00 | 135 | 62 |
+
+Passive seated recovery; second-minute reduction 37 bpm. Do not conflate recovery-start HR (197, Amazfit) with the Fitbit workout peak (199). Watch-defined Z4 (175–191 bpm) 38:35, displayed 63%; Z5 (192–205 bpm) 18:07, displayed 29%. Combined Z4/5 time 56:42 (~93.1% of 1:00:53.72 by duration; displayed percentages total 92%, likely rounding/truncation). Other zones cropped. Watch zone definitions are not validated physiological thresholds and may differ from Fitbit.
+
+[COMPARISON] Aug 28 historical recovery 192→138 bpm in 3 min (54 bpm drop); Dec 5 197→135 (62 bpm drop). Difference +8 bpm in recovery magnitude, encouraging but not established improvement because effort, protocol and sensor may differ. One-minute recovery 15 bpm; larger second-minute decline; movement/posture affect comparability. Seated recovery is not evidence of half-marathon pace sustainability or cardiac clearance. For future comparisons, record recovery posture, starting HR and sampling protocol. Reference: [recovery protocols and HRR](https://pubmed.ncbi.nlm.nih.gov/24149885/).
+
+**Matched 10K cardiovascular comparison — September 19 vs December 5, 2026**
+
+| Time (min) | Sep 19 avg HR | Dec 5 avg HR | Dec minus Sep (bpm) |
+| --- | ---: | ---: | ---: |
+| 0–6 | 173.4 | 172.5 | -0.9 |
+| 6–12 | 184.2 | 184.6 | +0.4 |
+| 12–18 | 188.8 | 186.5 | -2.3 |
+| 18–24 | 190.3 | 188.1 | -2.2 |
+| 24–30 | 193.2 | 189.8 | -3.4 |
+| 30–36 | 194.6 | 191.6 | -3.0 |
+| 36–42 | 193.9 | 194.6 | +0.7 |
+| 42–48 | 196.0 | 194.4 | -1.6 |
+| 48–54 | 196.0 | 194.4 | -1.6 |
+| 54–60 | 198.3 | 195.2 | -3.1 |
+
+[CALCULATED — means of equal-duration six-minute block means; approximate, not sample- or time-weighted whole-run statistics]
+- September first 30 min 185.98 bpm; second 30 min 195.76 bpm; rise 9.78 bpm.
+- December first 30 min 184.30 bpm; second 30 min 194.04 bpm; rise 9.74 bpm.
+- Matched first 60 min: 190.87 vs 189.17 bpm; December lower by 1.70 bpm and lower in 8 of 10 bins.
+- September 18–24 min first bin averaging ≥190 bpm; December 30–36 min, two bins later (12 min). Bin means do not identify first instantaneous threshold crossing.
+- September final matched 6 min 198.3 bpm; December 195.2 bpm (−3.1). September all recorded samples ≥191 bpm from 30:00 to 62:42; December from 36:00 to 61:00. Exact HR-zone times cannot be inferred from these sampled-bin summaries.
+- Whole-record average 191.0 vs 189.1 bpm (−1.9), peak 201 vs 199 bpm (−2). At historical recorded max 206 bpm, respective averages ~92.7% vs 91.8%, not targets or medical thresholds.
+
+| Metric | Sep 19 | Dec 5 |
+| --- | ---: | ---: |
+| GPS-derived 10.00km split | 1:00:02 | 1:00:50.52 |
+| 10km pace (approx.) | 6:00/km | 6:05/km |
+| First 5km | 29:46 | 30:23.18 |
+| Second 5km | 30:16 | 30:27.34 |
+| Positive split | 30s | 4.16s |
+| Cadence | 159 spm | 157 spm |
+| RPE | 10/10 | 8–9/10 |
+| Final km pace | 5:43/km | 5:50/km |
+
+[INFERENCE — moderate] December had similar sustained cardiovascular demand at a slightly slower 10km pace, lower recorded mean HR, lower subjective effort and more even half-to-half pacing. The first/second-half HR rise was almost unchanged. September was faster and had documented ~80 m climb; December elevation unverified; sensor differences (even within December Fitbit/Amazfit averages differ by 2.1 bpm), route, fatigue, weather and pre-race preparation limit cause attribution. No conclusive matched-effort aerobic-efficiency or threshold improvement demonstrated. Reported December reserve of 3–5km is subjective, not a verified continuation. September had no sharp right calf pain; December increasing right lower-calf tightness/fatigue plus km 9 respiratory fatigue. No medical diagnosis inferred.
+
+**HM goal discussion — December 20 (conditional, not an updated training schedule)**
+- Sub-2:15 is now the athlete/coach discussion's challenging primary target assuming full recovery; sub-2:10 stretch, sub-2:20 secondary; central estimate ~2:16, realistic range ~2:13–2:19. Standard 10K race equivalence from 1:00:50.52 yields ~2:14:15, assuming adequate endurance. Longest logged run remains 17.03km on Nov 29 (substantial late leg fatigue). Forecast is uncertain and not clearance.
+- Illustrative negative-split strategy if symptom-free and assessed: 0–5km 6:30/km (32:30), 5–10km 6:25 (1:04:35), 10–15km 6:22 (1:36:25), 15–20km 6:17 (2:07:50), remaining 1.0975km 6:15 (2:14:42). Effort-led, not mandatory pace or HR targets; abandon time goal if calf symptoms recur or exertion is excessive. No additional hard fitness test before race; recommend sports-physio assessment and graded symptom-free return. The existing coaching plan has not been edited.
+
 ---
 
 ### Date: December 3, 2026 — short easy run
@@ -1305,8 +1359,29 @@ From this date forward, all entries must distinguish:
 
 **3. Physiological & Cardiorespiratory Telemetry:**
 - *Cardiac Output:* Average HR sat at **191 BPM**, peaking at **201 BPM** (97.5% of tested maximum HR of 206 BPM).
-- *Lactate Clearance & Pain Tolerance:* The athlete sustained between 188 and 201 BPM for over 45 continuous minutes without systemic lactate acidosis shutdown or muscular failure. This demonstrates world-class mental fortitude and elite anaerobic threshold buffer capacity.
+- *Sustained Recorded HR:* Historically described as 45+ minutes in the 188–201 bpm range. The newly supplied TCX summary below supports sustained high HR, but does not establish exact threshold time, lactate kinetics or cardiac health.
 - *Diaphragm / ETAP Management:* At km 6–7, an initial diaphragmatic twinge emerged. Instead of panicking or walking, the athlete actively managed it on the run using the prescribed 3:2 rhythmic belly breathing, synchronizing foot strikes to exhale on alternating feet. The stitch was successfully smothered and dissipated, allowing the ferocious 5:43 final km kick.
+
+
+**Supplementary HR data — September 19 TCX summary (added December 6, 2026)**
+
+[FACT — athlete-supplied `26196.png`] The newly shared TCX analysis displays 10.3 km / 1:02:42 / 6:05/km, 1,505 HR readings, minimum 141 bpm, average 191.0 bpm and maximum 201 bpm. The existing GPS/race record (10.39 km / 1:02:34; 10.00km split 1:00:02) is retained independently; the timing/distance differences are unresolved. Sensor model and sampling details not established by this screenshot; no raw TCX provided in this conversation.
+
+| Time (min) | Min HR (bpm) | Max HR (bpm) | Avg HR (bpm) |
+| --- | ---: | ---: | ---: |
+| 0–6 | 141 | 185 | 173.4 |
+| 6–12 | 179 | 190 | 184.2 |
+| 12–18 | 185 | 192 | 188.8 |
+| 18–24 | 187 | 194 | 190.3 |
+| 24–30 | 189 | 196 | 193.2 |
+| 30–36 | 191 | 198 | 194.6 |
+| 36–42 | 192 | 196 | 193.9 |
+| 42–48 | 193 | 198 | 196.0 |
+| 48–54 | 192 | 200 | 196.0 |
+| 54–60 | 194 | 201 | 198.3 |
+| 60–62:42 | 196 | 201 | 198.3 |
+
+[CALCULATED] Every recorded sample in the displayed blocks from minute 30 through 62:42 was at least 191 bpm (32:42 of elapsed block coverage, not an exact sample-by-sample HR-zone duration). First block averaging ≥190 bpm: 18–24 min. The earlier historical assertion of continuous 45+ minutes at 188–201 bpm cannot be confirmed from this summary. The new matched six-minute data are compared with December 5 below in that dated entry.
 
 **4. Biomechanics & Tissue Integrity:**
 - *Cadence & Stride:* Averaged 159 SPM (peaking at 160 SPM) with a 1.05m stride. In the final kilometer at 5:43/km pace, stride expanded smoothly to 1.11m without overstriding or braking.
