@@ -10,7 +10,7 @@
 * **Target Date:** December 20th, 2026 (Sunday)  
 * **Primary Target Time:** **Sub-2:10:00 (5:58 – 6:09 /km)**; Moonshot: **Sub-2:00:00 (5:41 /km)**  
 * **Benchmark Reference:** 10K recorded 10.00km split of 1:00:02 (Sep 19, 2026; 80m elevation) & current recorded 5K of 26:45.64 (five full-km laps, Nov 6; full activity 5.01km / 26:49 moving; exact Strava best effort and elapsed time not shown).  
-* **Current Phase:** Phase 3, Week 17 (Nov 15–21) — Symptom-led return to running; Nov 20 status and Nov 22 recommendation override earlier distance targets below.
+* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery / running suspended as of Dec 7. The Dec 7 adjustment below supersedes historical mileage, quality, taper and race targets.
 
 **2. Intermediate Event: Bengaluru Midnight Marathon 10K (KTPO Whitefield)**  
 * **Target Date:** December 5th, 2026 (Saturday night; 15 days pre-Half Marathon)  
@@ -19,7 +19,17 @@
 
 ---
 
-### Latest training adjustment — November 20, 2026
+### Latest training adjustment — December 7, 2026 (supersedes earlier schedule)
+
+**[FACT]** Dec 5 hard 10.01km workout (1:00:53.72, RPE 8–9) involved increasing right lower-calf tightness. Dec 6 morning onset of focal right lower-medial calf stiffness; Dec 7 left calf normal, right calf 0/10 resting pain but 4/10 walking pain, unchanged since Sunday morning, no light-touch tenderness or unusual symptoms reported. See Dec 7 coaching log. No Dec 7 run reported.
+
+**[ACTION — symptom-led taper/recovery]** RED running-readiness flag. Dec 7 no running, cycling, heavy lower-body work or loaded calf raises; avoid unnecessary walks, aggressive stretching and deep massage. Gentle painless ankle mobility and optional seated upper-body work if comfortable. Dec 8 reassess symptoms; obtain in-person sports-medicine assessment Dec 7–8. No fixed return date, no quality workouts, long runs, strides or make-up mileage while symptomatic. Follow clinician assessment and restore pain-free daily function, mobility and comparable strength before a gradual easy return; monitor next-morning response. Do not force progression to meet the race calendar.
+
+**[RACE DECISION]** Dec 20 half marathon is 13 days away; participation and any time target are conditional on symptom resolution, clinical assessment and successful gradual return to running. Historical sub-2:10/sub-2:00 goals and probabilities below are not current race-clearance or pace prescriptions. Skip the event if recovery is incomplete. Priority is recovery and long-term consistency rather than additional fitness tests. All future sessions listed below are historical plans unless explicitly reapproved after recovery.
+
+---
+
+### Historical training adjustment — November 20, 2026
 
 **Completed:** Friday Nov 20 pain-free return-to-running **5.03km / 42:18.48 / 8:24/km, HR 153 avg / 169 max**. Athlete reports free/easy breathing and no calf pain during the run. This follows Nov 17 lower-inner-right-calf pain even during walking (2/10); next-morning response is still unknown.
 

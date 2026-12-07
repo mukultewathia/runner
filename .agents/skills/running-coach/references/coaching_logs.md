@@ -4,6 +4,20 @@
 
 ---
 
+### Date: December 7, 2026 — Right lower-medial calf symptom assessment (post-10K)
+
+**[FACT — athlete report and location photo]** Left calf feels normal. The right calf feels stiff and strained, localized by the athlete's finger to the lower-inner calf above the ankle. Stiffness was first noticed Sunday morning (Dec 6), following the hard Dec 5 evening 10K. Current pain at rest **0/10**; during normal walking **4/10**; no tenderness on light touch; no unusual symptoms reported (including swelling, warmth/redness or bruising). Symptoms **unchanged compared with Sunday morning**. Exact walking phase that provokes pain, gait changes, ankle range of motion, calf strength and clinical examination findings are not established. Photo localization is not a diagnosis; the image itself is not stored in the repository.
+
+**[CONTEXT — recorded running]** Nov 17 right lower-inner calf pain with walking (2/10); Nov 28–29 recurrent discomfort, including 17.03km progressive long run with a 7km controlled-hard block. Dec 1 cycling and Dec 2 short easy jog tolerated; Dec 3 easy 2.10km involved stable ~2/10 tightness, normal walking afterward. Dec 5: 10.01km in 1:00:53.72 (RPE 8–9, Fitbit avg/max HR 189.1/199), with increasing right lower-calf tightness/fatigue during the effort. Recorded running mileage Nov 29–Dec 5 was 32.29km versus 25.80km the prior week (~25% increase). These are contextual exposures, not proof of causation.
+
+**[INFERENCE — high confidence for functional limitation]** 4/10 walking pain represents a deterioration in daily loading tolerance compared with Dec 3, despite no resting pain or reported visible changes. Operational status **RED — suspend running**; this is a training-readiness flag, not a medical severity grade. **[HYPOTHESIS — low/moderate confidence]** Local calf muscular overload or injury, potentially involving soleus or the muscle–tendon region; delayed-onset soreness or other structures remain possible. No specific muscle injury, tear, or grade confirmed; lack of swelling/tenderness does not exclude other causes.
+
+**[ACTION — coach recommendations, not completed activity]** No running, cycling, heavy lower-body work, loaded calf raises, unnecessary long walks, aggressive stretching or deep massage today. Relative rest, gentle pain-free ankle movement; seated upper-body work only if comfortable. Obtain in-person sports-medicine assessment today or tomorrow (Dec 7–8) given recurrence, persistent unilateral symptoms and walking pain. Seek urgent medical assessment if unilateral swelling, warmth, discoloration, worsening/unexplained pain or inability to bear weight develops; sudden breathlessness or chest pain requires emergency care. References: [NHS calf strain guidance](https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/calf-strain), [NHS DVT guidance](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/).
+
+**[VALIDATION / FOLLOW-UP]** Record daily walking pain score, rest pain and trend, onset/phase of walking discomfort, swelling/warmth, and clinician findings. No running until pain-free normal/brisk walking and stairs, restored ankle mobility and calf strength comparable to the other side, with no next-morning symptom increase; then gradual return based on assessment and symptom response, not the calendar. Dec 20 half marathon participation remains conditional on safe recovery and a tolerated gradual return; suspend further quality sessions and mileage targets. No new run is reported on Dec 7.
+
+---
+
 ### Date: December 5, 2026 — 10K workout and independent Fitbit armband HR readings
 
 **[FACT — Zepp/Amazfit screenshots]** Saturday 20:32 IST, outdoor running, Amazfit T-Rex 3 Pro (48mm): **10.01 km / 01:00:53.72 workout time / 6:04/km displayed average pace / 6:03/km GAP**, 187 bpm average HR, 157 spm average cadence, 4:44/km optimum pace and 1,001 watch-estimated kcal. Watch running lactate-threshold estimate: 187 bpm / 6:11/km (device estimate, unvalidated). Official race chip time and independent elevation data not supplied.
