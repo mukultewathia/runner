@@ -4,6 +4,14 @@
 
 ---
 
+### Date: December 8, 2026 — Follow-up calf symptom report
+
+**[FACT — athlete report]** Right inner calf, in the region the athlete identifies as the soleus, still feels tight and uncomfortable. Left calf feels much better / nearly normal. The anatomical attribution is athlete-reported, not a confirmed diagnosis. Today's numerical resting/walking pain, walking function, tenderness, swelling/warmth, exact right-side trend relative to yesterday, and any clinical assessment are not reported. The Dec 7 walking pain of 4/10 and rest pain of 0/10 remain historical values, not today's measurements. No new run reported.
+
+**[COACHING STATUS]** Persistent right-sided symptoms; improvement of left side is encouraging but does not establish recovery of the right. Retain Dec 7 RED running-readiness restriction pending reassessment and clinical review; no running or heavy calf loading until pain-free daily function and restored strength/mobility, then graded return. Dec 20 HM participation remains conditional on recovery. See Dec 7 assessment for context, prior advice and safety guidance.
+
+---
+
 ### Date: December 7, 2026 — Right lower-medial calf symptom assessment (post-10K)
 
 **[FACT — athlete report and location photo]** Left calf feels normal. The right calf feels stiff and strained, localized by the athlete's finger to the lower-inner calf above the ankle. Stiffness was first noticed Sunday morning (Dec 6), following the hard Dec 5 evening 10K. Current pain at rest **0/10**; during normal walking **4/10**; no tenderness on light touch; no unusual symptoms reported (including swelling, warmth/redness or bruising). Symptoms **unchanged compared with Sunday morning**. Exact walking phase that provokes pain, gait changes, ankle range of motion, calf strength and clinical examination findings are not established. Photo localization is not a diagnosis; the image itself is not stored in the repository.

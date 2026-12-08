@@ -10,7 +10,7 @@
 * **Target Date:** December 20th, 2026 (Sunday)  
 * **Primary Target Time:** **Sub-2:10:00 (5:58 – 6:09 /km)**; Moonshot: **Sub-2:00:00 (5:41 /km)**  
 * **Benchmark Reference:** 10K recorded 10.00km split of 1:00:02 (Sep 19, 2026; 80m elevation) & current recorded 5K of 26:45.64 (five full-km laps, Nov 6; full activity 5.01km / 26:49 moving; exact Strava best effort and elapsed time not shown).  
-* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery / running suspended as of Dec 7. The Dec 7 adjustment below supersedes historical mileage, quality, taper and race targets.
+* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery / running suspended as of Dec 7; persistent right calf symptoms on Dec 8. The Dec 7 adjustment and Dec 8 follow-up below supersedes historical mileage, quality, taper and race targets.
 
 **2. Intermediate Event: Bengaluru Midnight Marathon 10K (KTPO Whitefield)**  
 * **Target Date:** December 5th, 2026 (Saturday night; 15 days pre-Half Marathon)  
@@ -19,7 +19,13 @@
 
 ---
 
-### Latest training adjustment — December 7, 2026 (supersedes earlier schedule)
+### Latest symptom follow-up — December 8, 2026
+
+**[FACT]** Right inner calf (athlete-suspected soleus region) still tight/uncomfortable; left much better/nearly normal. No new numerical pain ratings, walking-function assessment or clinical findings reported. **[ACTION]** Maintain Dec 7 RED running restriction and recovery-first taper; no return to running or racing without resolution of symptoms, restored function and graded tolerance. Dec 20 HM remains conditional; no new workout prescribed or completed on this report.
+
+---
+
+### Training adjustment — December 7, 2026 (supersedes earlier schedule)
 
 **[FACT]** Dec 5 hard 10.01km workout (1:00:53.72, RPE 8–9) involved increasing right lower-calf tightness. Dec 6 morning onset of focal right lower-medial calf stiffness; Dec 7 left calf normal, right calf 0/10 resting pain but 4/10 walking pain, unchanged since Sunday morning, no light-touch tenderness or unusual symptoms reported. See Dec 7 coaching log. No Dec 7 run reported.
 
