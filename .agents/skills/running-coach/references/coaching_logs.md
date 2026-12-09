@@ -4,6 +4,16 @@
 
 ---
 
+### Date: December 9, 2026 — Morning calf recovery follow-up (10:36 IST)
+
+**[FACT — athlete report]** Left calf feels completely normal. Right calf is pain-free, but the athlete can still feel mild tightness or a stretch sensation at the previously painful points. Walking/stair-specific pain, calf strength, ankle mobility, loading tolerance, visible signs and clinical assessment were not separately reported. No new run reported. The Dec 7 walking pain of 4/10 remains historical; today's report is qualitative, not a separate walking-pain test.
+
+**[INFERENCE]** Clear subjective improvement from Dec 8 persistent right inner-calf discomfort; residual sensation does not establish full recovery or a specific muscle diagnosis.
+
+**[COACHING STATUS]** AMBER — improving, not yet cleared to run. Continue recovery-first approach; no running or heavy calf loading pending symptom-free daily function, restored mobility/strength and a graded return, preferably following sports-medicine assessment given recurrent symptoms. Dec 20 half marathon remains conditional.
+
+---
+
 ### Date: December 8, 2026 — Follow-up calf symptom report
 
 **[FACT — athlete report]** Right inner calf, in the region the athlete identifies as the soleus, still feels tight and uncomfortable. Left calf feels much better / nearly normal. The anatomical attribution is athlete-reported, not a confirmed diagnosis. Today's numerical resting/walking pain, walking function, tenderness, swelling/warmth, exact right-side trend relative to yesterday, and any clinical assessment are not reported. The Dec 7 walking pain of 4/10 and rest pain of 0/10 remain historical values, not today's measurements. No new run reported.
