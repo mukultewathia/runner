@@ -4,6 +4,16 @@
 
 ---
 
+### Date: December 10, 2026 — Right calf recovery check-in
+
+**[FACT — athlete report]** Right calf was pain-free at the brisk walking or stairs level today. No run was reported; running tolerance and next-morning response are not yet known.
+
+**[INFERENCE]** Encouraging improvement in daily function after the recent flare-up. This does not establish full recovery or readiness for speedwork or racing.
+
+**[COACHING STATUS]** AMBER — stick with walking today and reassess tomorrow morning. When returning to running, start with a short, easy walk-jog rather than speedwork and stop if the same tightness returns.
+
+---
+
 ### Date: December 9, 2026 — Morning calf recovery follow-up (10:36 IST)
 
 **[FACT — athlete report]** Left calf feels completely normal. Right calf is pain-free, but the athlete can still feel mild tightness or a stretch sensation at the previously painful points. Walking/stair-specific pain, calf strength, ankle mobility, loading tolerance, visible signs and clinical assessment were not separately reported. No new run reported. The Dec 7 walking pain of 4/10 remains historical; today's report is qualitative, not a separate walking-pain test.
