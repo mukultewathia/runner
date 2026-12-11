@@ -10,7 +10,7 @@
 * **Target Date:** December 20th, 2026 (Sunday)  
 * **Primary Target Time:** **Sub-2:10:00 (5:58 – 6:09 /km)**; Moonshot: **Sub-2:00:00 (5:41 /km)**  
 * **Benchmark Reference:** 10K recorded 10.00km split of 1:00:02 (Sep 19, 2026; 80m elevation) & current recorded 5K of 26:45.64 (five full-km laps, Nov 6; full activity 5.01km / 26:49 moving; exact Strava best effort and elapsed time not shown).  
-* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery; Dec 9 AMBER improving, right calf pain-free with residual mild tightness/stretch; running not yet cleared. Dec 7–9 recovery updates supersede historical mileage, quality, taper and race targets.
+* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery; Dec 11 AMBER improving, pain-free Dec 10 cycling and mild next-morning right calf tightness without pain; running not yet cleared. Dec 7–11 recovery updates supersede historical mileage, quality, taper and race targets.
 
 **2. Intermediate Event: Bengaluru Midnight Marathon 10K (KTPO Whitefield)**  
 * **Target Date:** December 5th, 2026 (Saturday night; 15 days pre-Half Marathon)  
@@ -19,7 +19,13 @@
 
 ---
 
-### Latest symptom follow-up — December 9, 2026
+### Latest symptom follow-up — December 11, 2026
+
+**[FACT]** Dec 10 morning pain-free brisk walking/stairs; evening indoor cycling 30:58.57, 14.00 km device-reported, avg/max HR 161/175, RPE 3–4, calf normal during/immediately after. Dec 11 morning slight tightness, no pain. **[ACTION]** AMBER improving; no running or heavy calf loading today. Rest or gentle pain-free walking; easy seated low-resistance cycling only if symptoms stable/improving and no worsening during/after or following morning. Require pain-free daily function, restored mobility/strength and graded walk-jog tolerance, preferably sports physiotherapy assessment, before returning to running. No make-up mileage, speedwork or race-pace tests. Dec 20 HM participation and time goal remain conditional; if impact tolerance is not restored, do not race. This supersedes historical W20/W21 taper mileage and quality prescriptions.
+
+---
+
+### Symptom follow-up — December 9, 2026
 
 **[FACT]** Left calf feels completely normal. Right calf is pain-free, but the athlete can still feel mild tightness or a stretch sensation at the previously painful points. Walking/stair-specific pain, calf strength, ankle mobility, loading tolerance, visible signs and clinical assessment were not separately reported. No new run reported. **[ACTION]** AMBER — improving, not yet cleared to run. Continue recovery-first approach; no running or heavy calf loading pending symptom-free daily function, restored mobility/strength and a graded return, preferably following sports-medicine assessment given recurrent symptoms. Dec 20 half marathon remains conditional.
 
