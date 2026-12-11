@@ -90,6 +90,8 @@
 
 ## Cross-Training Log (non-running; excluded from all running mileage totals)
 
+- **2026-12-10 — Indoor cycling, 21:27 IST:** 14.00 km device-reported cycling distance; **00:30:58.57** workout time, 27.13 km/h average speed, 161 bpm average / 175 bpm maximum HR, 409 estimated kcal, Zepp training load 130, Z5 0:00. **RPE 3–4/10; right calf completely normal during and immediately after; Dec 11 morning slight tightness without pain.** No power, resistance or cadence supplied. ~31 minutes aerobic cross-training; **0 km running**. See Dec 11 coaching log for recovery assessment.
+
 - **2026-12-01 — Indoor cycling, 21:27 IST:** 16.35 km device-reported cycling distance; workout time **00:38:06.92**, 25.75 km/h average speed, 148 bpm average / 170 bpm maximum HR, estimated 451 kcal, Zepp training load 110, aerobic training effect 3.1 / anaerobic 0.1. **RPE 4–5/10 (moderate); athlete reports right calf completely normal during and after cycling, no limiting factor, and could continue much longer.** Next-morning response pending. No power, resistance or cadence supplied. This contributes ~38 minutes of aerobic cross-training, **0 km running**, not a validated running-equivalent distance. See Dec 1 evening coaching log for HR zones and lap data.
 
 ---
