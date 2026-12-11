@@ -4,6 +4,16 @@
 
 ---
 
+### Date: December 11, 2026 — December 10 indoor cycling and next-morning right-calf check
+
+**[FACT — Zepp screenshot, athlete feedback]** Dec 10, 21:27 IST, Amazfit T-Rex 3 Pro (48mm): indoor cycling, 14.00 km device-reported distance, 00:30:58.57 workout time, 27.13 km/h average speed, 161 bpm average HR, 175 bpm maximum HR, 409 estimated kcal, Zepp training load 130. Displayed Z5 (192–205 bpm) 0:00. HR trace rises during initial ~4 min, then broadly stable around 155–175 bpm by visual inspection; no raw HR series, power, resistance or cycling cadence supplied. Athlete reports RPE 3–4/10, right calf completely normal during cycling and normal immediately afterward. Dec 11 morning: slight tightness, no pain; specific walking/stair function today, objective strength, ankle mobility and clinical findings not yet established.
+
+**[INFERENCE — moderate confidence]** Comfortable aerobic cross-training by athlete RPE despite relatively elevated wrist HR; low-impact cycling was tolerated without immediate symptoms, with residual next-morning tightness. Compared with Dec 1 cycling (38:06.92, HR 148/170, RPE 4–5, load 110), HR/load higher despite lower reported effort; differences in resistance, conditions, sensor accuracy and fatigue are unmeasured, so no cycling fitness or threshold conclusion. Residual tightness could reflect pre-existing symptoms or response to loading; causality and tissue healing not established.
+
+**[ACTION / VALIDATION]** AMBER — improving, not cleared for running or racing. Dec 11: no running, speedwork, heavy calf loading or make-up mileage; rest or gentle pain-free walking, monitor morning symptoms. Repeat seated low-resistance cycling at easy conversational effort only if symptoms are stable or improving, with no pain or worsening during/after or next morning. Before short flat walk-jog, establish pain-free normal/brisk walking and stairs, restored calf mobility/strength, and no worsening next morning; prefer sports physiotherapy assessment given recurrent flare-ups. Stop if symptoms recur, worsen, or alter gait. Dec 20 HM participation remains conditional on clinician assessment and graded impact tolerance; do not force 2:15 or other time targets. No running mileage added. Seek urgent evaluation for new unilateral swelling, warmth/redness or unexplained worsening pain; emergency care for chest pain or sudden shortness of breath.
+
+---
+
 ### Date: December 10, 2026 — Right calf recovery check-in
 
 **[FACT — athlete report]** Right calf was pain-free at the brisk walking or stairs level today. No run was reported; running tolerance and next-morning response are not yet known.
