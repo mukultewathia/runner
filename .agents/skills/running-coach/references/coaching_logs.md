@@ -4,6 +4,16 @@
 
 ---
 
+### Date: December 11, 2026 — Evening walk-jog and calf recovery follow-up
+
+**[FACT — Strava screenshots and athlete report]** 21:00 IST, 1.86km / 18:05 moving time / 9:43/km, average/max HR 125/147 bpm, average cadence 136 spm, estimated 164 kcal. Amazfit T-Rex 3 Pro (48mm), ASICS Novablast 6. Walking warm-up followed by jogging; right calf completely normal during the run with no symptoms; slight tightness immediately afterward. Left calf completely normal. HR visually approximately 135–147 bpm after 0.5km; no raw trace, exact walk/jog split, RPE, or next-morning report. Sources: Screenshot_20261211-213409.png and 26804.png plus athlete follow-up.
+
+**[INFERENCE]** Encouraging short-duration impact tolerance compared with Dec 7 walking pain (4/10), but immediate residual tightness and prior delayed flare-ups mean recovery is incomplete or unverified. Low mixed-session HR/cadence reflect walking warm-up and easy effort; no aerobic-fitness or race-readiness conclusion.
+
+**[ACTION]** AMBER, not cleared for running progression/racing. Dec 12 no running, monitor walking/stairs and next-morning symptoms; rest or easy seated low-resistance cycling only if symptoms stable/improving and no worsening. Recommend sports physiotherapy assessment given recurring focal calf symptoms. Further graded walk-jog only after symptoms settle, pain-free daily function and restored mobility/strength, with no worsening next morning; no speedwork, long run or make-up mileage. Dec 20 HM and 2:15 target conditional on assessment and demonstrated impact tolerance; skip if not recovered. Seek urgent assessment for new unilateral swelling, warmth/redness or unexplained worsening pain; emergency care for chest pain or sudden breathlessness.
+
+---
+
 ### Date: December 11, 2026 — December 10 indoor cycling and next-morning right-calf check
 
 **[FACT — Zepp screenshot, athlete feedback]** Dec 10, 21:27 IST, Amazfit T-Rex 3 Pro (48mm): indoor cycling, 14.00 km device-reported distance, 00:30:58.57 workout time, 27.13 km/h average speed, 161 bpm average HR, 175 bpm maximum HR, 409 estimated kcal, Zepp training load 130. Displayed Z5 (192–205 bpm) 0:00. HR trace rises during initial ~4 min, then broadly stable around 155–175 bpm by visual inspection; no raw HR series, power, resistance or cycling cadence supplied. Athlete reports RPE 3–4/10, right calf completely normal during cycling and normal immediately afterward. Dec 11 morning: slight tightness, no pain; specific walking/stair function today, objective strength, ankle mobility and clinical findings not yet established.
