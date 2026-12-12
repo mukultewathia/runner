@@ -4,6 +4,26 @@
 
 ---
 
+### Date: December 12, 2026 — 5km return-to-running and calf recovery assessment
+
+**[FACT — Zepp screenshots and athlete report]** Sat 18:40 IST, Amazfit T-Rex 3 Pro (48mm), outdoor running 5.00km / 00:41:41.53, watch average pace/GAP 8:19/km, optimum pace 7:39/km, average HR 149 bpm, average cadence 151 spm, 493 estimated kcal. Max HR, zone durations, raw trace, weather, elevation, shoes and numeric RPE not supplied. Athlete reports mild right-calf tightness without pain during running, left calf completely normal, calves completely normal immediately afterward, comfortably conversational breathing and fresh legs throughout. Next-morning response unknown. Watch LT estimate 187 bpm / 7:07/km is unvalidated; do not recalibrate training thresholds from this run.
+
+| Km | Watch pace | GAP | Lap time | Avg HR (bpm) | Cadence (spm) | Step length (cm, inferred) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 8:26 | 8:28 | 8:26.66 | 133 | 149 | 79 |
+| 2 | 8:13 | 8:12 | 8:13.29 | 147 | 151 | 80 |
+| 3 | 8:16 | 8:15 | 8:16.35 | 154 | 152 | 79 |
+| 4 | 8:13 | 8:13 | 8:13.76 | 156 | 152 | 79 |
+| 5 | 8:28 | 8:29 | 8:28.51 | 159 | 152 | 77 |
+
+Five lap times sum to 41:38.57, 2.96s shorter than workout summary; preserve both as displayed, residual distance unknown. Source: Screenshot_20261212-193231.png and 26889.png; athlete feedback.
+
+**[INFERENCE]** Stable cadence (149–152), step length (77–80cm), and pace (15s/km spread); HR rose 12 bpm from km 2 to km 5 despite slower final pace, compatible with drift but causes unconfirmed. Compared with Oct 14 (5km, 8:30/km, HR 155), Nov 20 (5.03km, 8:24/km, HR 153) and Dec 2 (3.15km, 8:47/km, HR 152), today's easy-run efficiency is encouraging: ~0.807 metres per heartbeat vs ~0.778 on Nov 20 (~3.8% higher using rounded watch metrics). Conditions and sensor differences prevent a firm fitness or threshold conclusion. No obvious evidence of major aerobic loss. Improved immediate calf response compared with Dec 11 walk-jog, but the increase from a short mixed activity to 42 minutes continuous running exceeded the Dec 11 rest recommendation. Delayed flare-up and objective strength/mobility remain unverified; absence of immediate pain does not establish healing.
+
+**[ACTION]** AMBER improving, not cleared for race or mileage progression. Dec 13 rest from running; optional ~30min easy seated low-resistance cycling only if symptom-free, without worsening. Dec 14 recommend sports physiotherapy assessment and gentle symptom-guided rehabilitation. Dec 15 consider a short graded easy run only if symptoms resolved, pain-free normal daily function, strength/mobility restored and graded loading appropriate after assessment. No heavy calf loading, speedwork, long run or make-up mileage. Dec 20 HM and sub-2:15 (6:24/km) remain conditional; skip if recovery incomplete. No race-readiness conclusion from this 5km. Monitor tonight and next 24–48h, especially Dec 13 morning. Urgent assessment if new unilateral swelling/warmth/redness or unexplained worsening pain; emergency care for sudden breathlessness or chest pain.
+
+---
+
 ### Date: December 11, 2026 — Evening walk-jog and calf recovery follow-up
 
 **[FACT — Strava screenshots and athlete report]** 21:00 IST, 1.86km / 18:05 moving time / 9:43/km, average/max HR 125/147 bpm, average cadence 136 spm, estimated 164 kcal. Amazfit T-Rex 3 Pro (48mm), ASICS Novablast 6. Walking warm-up followed by jogging; right calf completely normal during the run with no symptoms; slight tightness immediately afterward. Left calf completely normal. HR visually approximately 135–147 bpm after 0.5km; no raw trace, exact walk/jog split, RPE, or next-morning report. Sources: Screenshot_20261211-213409.png and 26804.png plus athlete follow-up.

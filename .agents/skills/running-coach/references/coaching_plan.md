@@ -10,7 +10,7 @@
 * **Target Date:** December 20th, 2026 (Sunday)  
 * **Primary Target Time:** **Sub-2:10:00 (5:58 – 6:09 /km)**; Moonshot: **Sub-2:00:00 (5:41 /km)**  
 * **Benchmark Reference:** 10K recorded 10.00km split of 1:00:02 (Sep 19, 2026; 80m elevation) & current recorded 5K of 26:45.64 (five full-km laps, Nov 6; full activity 5.01km / 26:49 moving; exact Strava best effort and elapsed time not shown).  
-* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery; Dec 11 evening AMBER improving; short pain-free walk-jog followed by slight right-calf tightness; next-morning response pending, running progression/racing not cleared. Dec 7–11 recovery updates supersede historical mileage, quality, taper and race targets.
+* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery; Dec 12 AMBER improving after 5km easy run, mild painless right-calf tightness during and normal immediately afterward; next-morning response and objective function pending. Dec 12 recovery update supersedes historical mileage, quality, taper and race targets.
 
 **2. Intermediate Event: Bengaluru Midnight Marathon 10K (KTPO Whitefield)**  
 * **Target Date:** December 5th, 2026 (Saturday night; 15 days pre-Half Marathon)  
@@ -19,7 +19,15 @@
 
 ---
 
-### Latest symptom follow-up — December 11, 2026 (evening)
+### Latest symptom follow-up — December 12, 2026 (evening)
+
+**[FACT]** 5.00km easy / 41:41.53 / 8:19/km, HR 149, cadence 151. Mild right-calf tightness without pain during running; left calf normal; calves completely normal immediately afterward; comfortably conversational breathing and legs fresh throughout. Dec 12 running exceeded prior rest advice. Next-morning symptoms and objective function not established.
+
+**[ACTION]** AMBER improving, not cleared. Dec 13 rest from running; optional ~30min easy seated low-resistance cycling if symptom-free and no worsening. Dec 14 sports physiotherapy assessment and gentle symptom-guided rehabilitation recommended. Dec 15 short graded easy run only if symptoms have resolved, normal daily function and restored strength/mobility, and appropriate after assessment. Monitor 24–48h response. No speedwork, long runs, heavy calf loading or make-up mileage. Dec 20 HM and sub-2:15 target conditional on recovery and graded impact tolerance; skip if not recovered. This supersedes earlier prospective Dec 12–15 training instructions; historical primary race goals remain for reference, not clearance.
+
+---
+
+### Earlier symptom follow-up — December 11, 2026 (evening)
 
 **[FACT]** 1.86km walk warm-up then jog, 18:05 moving time, 9:43/km, HR 125/147, cadence 136. Both calves normal throughout jogging; slight right-calf tightness immediately afterward. Next-morning response not known. **[ACTION]** AMBER; no running Dec 12. Monitor daily function and next-morning response. Rest or easy seated low-resistance cycling if stable/improving without worsening. Recommend sports physiotherapy assessment and symptom-free daily function, restored strength/mobility and graded impact tolerance before progression. No speedwork, long run or make-up mileage. Dec 20 participation and 2:15 target conditional; skip race if not recovered. This supersedes earlier Dec 11 prospective instructions.
 
