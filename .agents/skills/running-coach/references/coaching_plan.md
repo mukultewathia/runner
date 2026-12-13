@@ -10,7 +10,7 @@
 * **Target Date:** December 20th, 2026 (Sunday)  
 * **Primary Target Time:** **Sub-2:10:00 (5:58 – 6:09 /km)**; Moonshot: **Sub-2:00:00 (5:41 /km)**  
 * **Benchmark Reference:** 10K recorded 10.00km split of 1:00:02 (Sep 19, 2026; 80m elevation) & current recorded 5K of 26:45.64 (five full-km laps, Nov 6; full activity 5.01km / 26:49 moving; exact Strava best effort and elapsed time not shown).  
-* **Current Phase:** Week 20 (Dec 6–12) — Symptom-led recovery; Dec 12 AMBER improving after 5km easy run, mild painless right-calf tightness during and normal immediately afterward; next-morning response and objective function pending. Dec 12 recovery update supersedes historical mileage, quality, taper and race targets.
+* **Current Phase:** Week 21 (Dec 13–19) — AMBER, improving. Dec 13 recovery update takes precedence over earlier mileage, taper and race targets.
 
 **2. Intermediate Event: Bengaluru Midnight Marathon 10K (KTPO Whitefield)**  
 * **Target Date:** December 5th, 2026 (Saturday night; 15 days pre-Half Marathon)  
@@ -19,7 +19,15 @@
 
 ---
 
-### Latest symptom follow-up — December 12, 2026 (evening)
+### Latest symptom follow-up — December 13, 2026 (evening)
+
+**[FACT]** 2.01 km easy at 8:27/km, HR 137. Athlete reported no pain on waking, no discomfort while running, a planned stop and effortless effort. The 1/10 response appears to refer to the calf immediately afterward. Exact sensation unspecified. Dec 14 morning response pending.
+
+**[ACTION]** Rest Dec 14. Consider 3 km easy Dec 15 and an optional 2–3 km easy Dec 17 only if symptoms settle, walking and calf raises are pain-free and there is no next-morning worsening. Stop if symptoms return. No speedwork or long run. Recommend sports physio assessment before racing. Dec 20 participation and 2:15 goal remain conditional on recovery and graded impact tolerance.
+
+---
+
+### Earlier symptom follow-up — December 12, 2026 (evening)
 
 **[FACT]** 5.00km easy / 41:41.53 / 8:19/km, HR 149, cadence 151. Mild right-calf tightness without pain during running; left calf normal; calves completely normal immediately afterward; comfortably conversational breathing and legs fresh throughout. Dec 12 running exceeded prior rest advice. Next-morning symptoms and objective function not established.
 

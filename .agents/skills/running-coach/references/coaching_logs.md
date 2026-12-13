@@ -4,6 +4,21 @@
 
 ---
 
+### Date: December 13, 2026 — Planned recovery run
+
+**[FACT — Zepp screenshots and athlete report]** Sun 19:28 IST, 2.01 km in 17:00.28, pace and GAP 8:27/km, HR 137 bpm, cadence 152 spm. Athlete reported no pain on waking, no discomfort while running, a planned stop and effortless effort. The 1/10 response appears to refer to the calf immediately afterward. Exact sensation unspecified. Dec 14 morning response pending.
+
+| km | Pace | GAP | Lap time | HR | Cadence | Stride (cm) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 8:29 | 8:29 | 8:29.45 | 133 | 150 | 78 |
+| 2 | 8:26 | 8:25 | 8:26.58 | 143 | 154 | 76 |
+
+**[INFERENCE]** First kilometre HR matched Dec 12. Second kilometre HR was 4 bpm lower at a 13 s/km slower pace. Easy effort was well tolerated during the run. Two kilometres cannot establish half marathon durability.
+
+**[ACTION]** Rest Dec 14. Consider 3 km easy Dec 15 and an optional 2–3 km easy Dec 17 only if symptoms settle, walking and calf raises are pain-free and there is no next-morning worsening. Stop if symptoms return. No speedwork or long run. Recommend sports physio assessment before racing. Dec 20 participation and 2:15 goal remain conditional on recovery and graded impact tolerance.
+
+---
+
 ### Date: December 12, 2026 — 5km return-to-running and calf recovery assessment
 
 **[FACT — Zepp screenshots and athlete report]** Sat 18:40 IST, Amazfit T-Rex 3 Pro (48mm), outdoor running 5.00km / 00:41:41.53, watch average pace/GAP 8:19/km, optimum pace 7:39/km, average HR 149 bpm, average cadence 151 spm, 493 estimated kcal. Max HR, zone durations, raw trace, weather, elevation, shoes and numeric RPE not supplied. Athlete reports mild right-calf tightness without pain during running, left calf completely normal, calves completely normal immediately afterward, comfortably conversational breathing and fresh legs throughout. Next-morning response unknown. Watch LT estimate 187 bpm / 7:07/km is unvalidated; do not recalibrate training thresholds from this run.
