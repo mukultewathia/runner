@@ -4,6 +4,36 @@
 
 ---
 
+### Date: December 17, 2026 — Three taper runs and calf recovery follow-up
+
+**[FACT — Zepp screenshots and athlete report]** Dec 14: 3.02km / 22:59.92 / 7:35/km / HR 153 / cadence 157. Dec 15: 4.08km / 27:42.31 / 6:46/km / HR 158 / cadence 159. Dec 17: 3.23km / 25:05.81 / 7:45/km / HR 147 / cadence 153. Athlete reports mild calf tightness during Dec 14 and 15, no discomfort during Dec 17, completely normal following mornings to date, and comfortable effort for Dec 17 race-pace kilometre. Side, exact tightness score and immediate post-run symptoms not separately supplied. Dec 18 morning response not yet known. Duplicate Dec 14 overview screenshot counted once.
+
+| Date | Lap | Distance (km) | Pace | GAP | Lap time | Avg HR | Cadence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dec 14 | 1 | 0.50 | 8:20 | 8:19 | 4:11.74 | 133 | 153 |
+| Dec 14 | 2 | 1.00 | 8:18 | 8:16 | 8:18.77 | 149 | 155 |
+| Dec 14 | 3 | 1.00 | 6:25 | 6:25 | 6:25.77 | 166 | 166 |
+| Dec 14 | 4 | 0.00 (rounded) | 5:51 | 5:02 | 0:01.39 | 169 | 129 |
+| Dec 14 | 5 | 0.52 | 7:45 | 5:02 | 4:02.23 | 160 | 154 |
+| Dec 15 | 1 | 1.00 | 7:49 | 7:50 | 7:49.33 | 134 | 153 |
+| Dec 15 | 2 | 1.00 | 6:31 | 6:31 | 6:31.28 | 158 | 162 |
+| Dec 15 | 3 | 1.00 | 6:22 | 6:22 | 6:22.99 | 170 | 162 |
+| Dec 15 | 4 | 1.00 | 6:18 | 6:19 | 6:18.94 | 175 | 163 |
+| Dec 15 | 5 | 0.08 | 7:25 | 6:19 | 0:39.76 | 174 | 148 |
+| Dec 17 | 1 | 1.00 | 8:14 | 8:15 | 8:14.23 | 138 | 152 |
+| Dec 17 | 2 | 1.00 | 8:15 | 8:16 | 8:15.52 | 145 | 154 |
+| Dec 17 | 3 | 0.22 | 9:02 | 8:59 | 2:00.57 | 144 | 134 |
+| Dec 17 | 4 | 1.00 | 6:27 | 6:26 | 6:27.28 | 160 | 162 |
+| Dec 17 | 5 | 0.01 | 8:58 | 6:26 | 0:08.20 | 167 | 146 |
+
+Lap data preserved as displayed, including anomalous partial-lap GAP and rounded distances. Max HR and full stride values not supplied. Three runs total 10.33km, 1:15:48.04; race-week logged total 12.34km. Five full faster km average ~6:25/km and ~166 bpm. Cadence 162–166 spm during those km. Dec 15 HR rose with increasing pace, not a validated constant-pace drift test.
+
+**[INFERENCE — moderate confidence]** Short-duration graded impact tolerance improving, especially normal reported following mornings and symptom-free Dec 17. Comfortable 6:27/km at 160 bpm supports short-block pace tolerance, not race-distance durability. HR comparisons confounded by warm-up, pace, conditions and sensor uncertainty. Prior Nov 29 17.03km (7km at ~6:30/km, HR ~184, late leg fatigue) and Dec 5 hard 10K with subsequent flare remain important constraints. Watch LT 187 bpm / 7:08/km is not validated.
+
+**[ACTION]** AMBER improving, not race clearance. Dec 18–19 rest from running and heavy calf loading, normal gentle pain-free walking only; no additional tests or speedwork. Sports physiotherapy assessment recommended before race due to recurrent focal calf symptoms. Dec 20 participation conditional on symptom resolution, normal strength/mobility and graded impact tolerance; skip if not recovered. 2:15 (~6:24/km) is a conditional stretch target, not a commitment; if cleared, start conservatively and do not chase time through calf symptoms. Stop if pain returns, increases or gait changes. Monitor Dec 18 morning. No medical diagnosis inferred.
+
+---
+
 ### Date: December 13, 2026 — Planned recovery run
 
 **[FACT — Zepp screenshots and athlete report]** Sun 19:28 IST, 2.01 km in 17:00.28, pace and GAP 8:27/km, HR 137 bpm, cadence 152 spm. Athlete reported no pain on waking, no discomfort while running, a planned stop and effortless effort. The 1/10 response appears to refer to the calf immediately afterward. Exact sensation unspecified. Dec 14 morning response pending.
