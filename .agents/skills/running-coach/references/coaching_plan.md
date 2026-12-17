@@ -10,7 +10,7 @@
 * **Target Date:** December 20th, 2026 (Sunday)  
 * **Primary Target Time:** **Sub-2:10:00 (5:58 – 6:09 /km)**; Moonshot: **Sub-2:00:00 (5:41 /km)**  
 * **Benchmark Reference:** 10K recorded 10.00km split of 1:00:02 (Sep 19, 2026; 80m elevation) & current recorded 5K of 26:45.64 (five full-km laps, Nov 6; full activity 5.01km / 26:49 moving; exact Strava best effort and elapsed time not shown).  
-* **Current Phase:** Week 21 (Dec 13–19) — AMBER, improving. Dec 13 recovery update takes precedence over earlier mileage, taper and race targets.
+* **Current Phase:** Week 21 (Dec 13–19) — AMBER, improving. Dec 17 recovery update takes precedence over earlier mileage, taper and race targets.
 
 **2. Intermediate Event: Bengaluru Midnight Marathon 10K (KTPO Whitefield)**  
 * **Target Date:** December 5th, 2026 (Saturday night; 15 days pre-Half Marathon)  
@@ -19,7 +19,17 @@
 
 ---
 
-### Latest symptom follow-up — December 13, 2026 (evening)
+### Latest symptom follow-up — December 17, 2026 (evening)
+
+**[FACT]** Dec 14 3.02km, Dec 15 4.08km, Dec 17 3.23km; race-week logged mileage 12.34km. Mild calf tightness during Dec 14 and 15, none during Dec 17, following mornings completely normal per athlete to date. Dec 17 fast km 6:27/km, HR 160, cadence 162, comfortable effort. Dec 18 morning response pending.
+
+**[INFERENCE]** Improved short-run tolerance but half-marathon durability and objective calf function remain unverified. Prior 17km with calf symptoms and late fatigue and Dec 5 10K flare remain relevant. 2:15 (~6:24/km) conditional, not confirmed.
+
+**[ACTION]** AMBER improving. Rest from running Dec 18–19, no heavy calf loading or additional tests; gentle pain-free walking only. Recommend sports physiotherapy assessment before race. Participate only if recovered with normal daily function, strength/mobility and graded impact tolerance; skip if incomplete recovery. If cleared, start conservatively, prioritize symptom-free completion over time and stop if pain returns or gait changes. This supersedes earlier race-week plans.
+
+---
+
+### Earlier symptom follow-up — December 13, 2026 (evening)
 
 **[FACT]** 2.01 km easy at 8:27/km, HR 137. Athlete reported no pain on waking, no discomfort while running, a planned stop and effortless effort. The 1/10 response appears to refer to the calf immediately afterward. Exact sensation unspecified. Dec 14 morning response pending.
 
