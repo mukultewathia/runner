@@ -4,6 +4,56 @@
 
 ---
 
+### Date: December 20, 2026 — Times Internet Half Marathon Bengaluru (new HM benchmark)
+
+**[FACT — provisional certificate, Zepp/Strava screenshots, bicep-band TCX, athlete confirmation]** Official provisional net time **2:05:20** for HM category (5:56.4/km on nominal 21.0975km distance); 9:40 under revised 2:15 target and 4:40 under original 2:10 target, pending final timing. Zepp workout **21.13km / 2:10:13.84**, 6:09/km displayed (6:09.8/km calculated with displayed distance); GAP 6:09/km, HM checkpoint 2:10:01, cadence 159spm, estimated 2,080 kcal. Strava moving time 2:10:13, 6:10/km, 121m elevation gain, cloudy 18°C/90% humidity, wind 8.3km/h from E; ASICS Novablast 6, Amazfit T-Rex 3 Pro 48mm, 04:01 IST. Watch versus provisional chip difference 4:53.84; reason unverified. Maintain separate time metrics; do not derive training pace or physiological equivalence from provisional chip time until discrepancy resolved. This is the first recorded HM and new longest recorded run (previous 17.03km Nov 29).
+
+**HR source hierarchy (athlete explicitly confirmed):** Use `exercise_tcx_file.tcx` exclusively for HR; it is from the external bicep band, not Zepp wrist sensor. 7,319 samples; min/mean/median/max 148/185.846/186/194 bpm. Average 90.2% and peak 94.2% of historical observed HRmax 206 (not a prescribed target or medical clearance). Zepp/Strava only for non-HR metrics. No GPS distance, pace, calorie or workout-duration values from TCX used. HR sample timestamp alignment assumes TCX activity ID 04:01:00 IST and Zepp displayed 04:01 activity start refer to same wall clock. First sample 04:03:29; last 06:11:59; gaps present, particularly km 1–3 and 13. Lap HR metrics are approximate timestamp-aligned sample statistics, not time-weighted exact chip splits. Sample counts by Zepp zone cutoffs applied to bicep HR: 663 at >=192 (9.06%), 6,581 at 175–191 (89.92%), 73 at 163–174 (1.00%), 2 below 163 (0.03%); these are percentages of samples, not exact zone durations or current physiological training zones. Bicep optical measurement is preferable to wrist in this comparison but not infallible.
+
+| Km | Zepp pace | GAP | Exact lap time | Bicep avg HR | Bicep max HR | Cadence (spm) | Step (cm) | Strava net elev (m) | HR samples |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 6:32 | 6:22 | 6:32.26 | 176.1 | 182 | 162 | 94 | 12 | 170 |
+| 2 | 6:16 | 6:15 | 6:16.96 | 178.5 | 184 | 162 | 97 | 2 | 286 |
+| 3 | 5:52 | 5:55 | 5:52.50 | 177.5 | 179 | 161 | 105 | -11 | 255 |
+| 4 | 6:15 | 6:15 | 6:15.42 | 179.4 | 184 | 160 | 99 | -1 | 375 |
+| 5 | 6:19 | 6:15 | 6:19.94 | 181.6 | 186 | 158 | 99 | 4 | 378 |
+| 6 | 6:18 | 6:15 | 6:18.70 | 184.1 | 187 | 159 | 99 | 2 | 378 |
+| 7 | 6:40 | 6:37 | 6:40.06 | 184.3 | 189 | 158 | 94 | 8 | 400 |
+| 8 | 6:09 | 6:05 | 6:09.64 | 187.6 | 191 | 159 | 101 | 1 | 369 |
+| 9 | 6:05 | 6:12 | 6:05.60 | 185.3 | 188 | 160 | 102 | -11 | 363 |
+| 10 | 6:09 | 6:14 | 6:09.58 | 184.9 | 189 | 159 | 101 | -2 | 367 |
+| 11 | 6:19 | 6:18 | 6:19.90 | 183.1 | 186 | 160 | 98 | 0 | 365 |
+| 12 | 6:24 | 6:18 | 6:24.95 | 185.9 | 191 | 160 | 97 | 5 | 384 |
+| 13 | 6:11 | 6:11 | 6:11.69 | 186.5 | 191 | 159 | 100 | -6 | 292 |
+| 14 | 6:26 | 6:26 | 6:26.03 | 187.3 | 190 | 158 | 98 | 3 | 371 |
+| 15 | 6:11 | 6:09 | 6:11.50 | 189.0 | 193 | 157 | 102 | 3 | 369 |
+| 16 | 5:45 | 5:44 | 5:45.41 | 191.7 | 194 | 158 | 109 | -2 | 346 |
+| 17 | 6:06 | 6:00 | 6:06.96 | 191.6 | 194 | 158 | 103 | 12 | 366 |
+| 18 | 5:43 | 5:50 | 5:43.41 | 190.8 | 192 | 160 | 108 | -11 | 339 |
+| 19 | 5:51 | 5:51 | 5:51.14 | 190.1 | 194 | 160 | 106 | -2 | 350 |
+| 20 | 5:52 | 5:57 | 5:52.50 | 188.3 | 191 | 160 | 106 | -4 | 351 |
+| 21 | 5:49 | 5:53 | 5:49.12 | 190.6 | 193 | 159 | 107 | -5 | 349 |
+| Final partial (~0.13km) | 6:07 | 6:45 | 0:50.46 | 190.2 | 191 | 158 | 99 | 0 | 50 |
+
+Lap time sum 2:10:13.73 vs Zepp overview 2:10:13.84 (0.11s difference); retain exact displayed lap times. Net elevation changes are rounded Strava per-km values, not cumulative gain. GAP and pace as displayed. Step length units inferred from magnitude and pace/cadence consistency.
+
+| Block | Zepp lap time | Pace | Bicep HR sample mean | Max HR | Mean cadence | Mean step length |
+| --- | --- | --- | --- | --- | --- | --- |
+| km 1–5 | 31:17.08 | 6:15/km | 179.07 | 186 | 160.6 | 98.8cm |
+| km 6–10 | 31:23.58 | 6:17/km | 185.22 | 191 | 159.0 | 99.4cm |
+| km 11–15 | 31:34.07 | 6:19/km | 186.37 | 193 | 158.8 | 99.0cm |
+| km 16–21 | 35:08.54 | 5:51/km | 190.52 | 194 | 159.2 | 106.5cm |
+
+First 10km 1:02:40.66 @6:16/km, HR 182.53; second 10km (km 11–20) 1:00:53.49 @6:05/km, HR 188.42. Estimated equal-distance halves of watch laps approximately 1:06:09 vs 1:03:50 (negative ~2:19; interpolation and rounded distance, not official chip splits). Final 5km (km 17–21) 29:23.13 @5:53/km, HR 190.29, cadence 159.4, mean step 106cm. Final 6km GAP ~5:53/km, indicating acceleration is not solely due to downhill sections. HR readings in km 16–21 averaged ~188–192 bpm; bicep band is authoritative, disregard wrist HR for this session.
+
+**[INFERENCE — high confidence for performance, moderate for mechanisms]** Strong watch-derived negative split with stable cadence and longer step length in the last six km; no observed late pace collapse. Step length does not establish landing position, force, overstriding, or pain-free tissue tolerance. The middle two 5km blocks differ by ~2 sec/km and ~1.15bpm average HR; this indicates broadly stable measured performance, not a controlled aerobic-decoupling test (course, weather, effort and sample coverage differ). Final acceleration increased HR, so cannot interpret combined HR rise as pure cardiac drift. Historical Dec 5 10.01km at 6:04/km watch and bicep HR 189.1/199 vs today's 21.13km at 6:09/km and 185.85/194 is encouraging endurance evidence, not matched-condition fitness quantification. HR sustained high for long duration; this does not establish LT1/LT2, training zones, race clearance, or safety.
+
+**[UNKNOWN — athlete follow-up required]** Calf symptoms during/immediately after run and following morning (each leg separately), walking/stairs, breathing and speech at km 10–15 and finish, overall RPE, intended negative split, reserve after finish, gels/fluids, any pauses, exact timing mat crossings and official final result. Do not infer absence of pain from pace or assign an athlete-reported RPE.
+
+**[ACTION]** Race completed; AMBER recovery pending symptom/function check. Longest recorded outing ~24% above Nov 29 17.03km (distance, separate from intensity). No make-up mileage, immediate quality workouts, or heavy lower-body loading; recovery and gradual easy return subject to symptoms and normal function. Sub-2 HM is a plausible future milestone (5:41/km), contingent on final timing verification, calf durability, and subsequent repeatable training. Do not change working thresholds based on a single race. See coaching plan for current recovery status.
+
+---
+
 ### Date: December 17, 2026 — Three taper runs and calf recovery follow-up
 
 **[FACT — Zepp screenshots and athlete report]** Dec 14: 3.02km / 22:59.92 / 7:35/km / HR 153 / cadence 157. Dec 15: 4.08km / 27:42.31 / 6:46/km / HR 158 / cadence 159. Dec 17: 3.23km / 25:05.81 / 7:45/km / HR 147 / cadence 153. Athlete reports mild calf tightness during Dec 14 and 15, no discomfort during Dec 17, completely normal following mornings to date, and comfortable effort for Dec 17 race-pace kilometre. Side, exact tightness score and immediate post-run symptoms not separately supplied. Dec 18 morning response not yet known. Duplicate Dec 14 overview screenshot counted once.

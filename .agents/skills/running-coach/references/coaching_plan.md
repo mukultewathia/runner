@@ -4,13 +4,23 @@
 
 ---
 
-## 🎯 Primary Goal & Key Events
+## Current status — December 20, 2026: HM completed; post-race recovery
+
+**[FACT]** Times Internet Bengaluru HM completed. Provisional official net time **2:05:20**, under both revised 2:15 and original 2:10 goals; watch activity **21.13km / 2:10:13.84** (6:09/km displayed), Zepp HM checkpoint 2:10:01. The ~4:54 difference is unresolved; retain both and verify final official result. HR from external bicep-band TCX only: 185.85 avg / 194 max bpm. Final 6km 35:08.54 at ~5:51/km, sample HR ~190.5 bpm. Race is logged in Week 22 (Dec 20–26), following 12.34km logged in Dec 13–19; longest previous logged run 17.03km on Nov 29. Athlete's post-race calf response, RPE, breathing and fueling are pending.
+
+**[ACTION]** **Week 22: AMBER — recovery and assessment, not cleared for progression.** No immediate quality work, heavy lower-body/calf training or make-up mileage. Reassess calf symptoms and daily function after race, especially following morning; gentle activity only as comfortable, graded easy running after normal function and recovery, and sports-physio assessment for recurrent focal symptoms. No target mileage assigned until response known.
+
+**[NEXT GOAL]** Sub-2:00 HM (~5:41/km) credible future milestone; verify final chip timing, establish symptom-free consistency and demonstrate repeatable race-specific endurance before selecting a date or training pace. Maintain user's 2027 interest in improving 5K/10K performance before a later HM, without rushing marathon progression. Prior target probability estimates, pre-race taper and prospective race decisions below are retained for historical context, not current instructions.
+
+---
+
+## 🎯 Primary Goal & Key Events (historical pre-race context)
 
 **1. Primary Target: Times Internet Bengaluru Half Marathon (21.0975 km)**  
 * **Target Date:** December 20th, 2026 (Sunday)  
 * **Primary Target Time:** **Sub-2:10:00 (5:58 – 6:09 /km)**; Moonshot: **Sub-2:00:00 (5:41 /km)**  
 * **Benchmark Reference:** 10K recorded 10.00km split of 1:00:02 (Sep 19, 2026; 80m elevation) & current recorded 5K of 26:45.64 (five full-km laps, Nov 6; full activity 5.01km / 26:49 moving; exact Strava best effort and elapsed time not shown).  
-* **Current Phase:** Week 21 (Dec 13–19) — AMBER, improving. Dec 17 recovery update takes precedence over earlier mileage, taper and race targets.
+* **Historical Phase:** Week 21 (Dec 13–19) — AMBER, improving. Superseded by Dec 20 race completion and Week 22 recovery update above.
 
 **2. Intermediate Event: Bengaluru Midnight Marathon 10K (KTPO Whitefield)**  
 * **Target Date:** December 5th, 2026 (Saturday night; 15 days pre-Half Marathon)  

@@ -32,6 +32,8 @@
 
 ---
 
+**Dec 20 endurance benchmark (see Section 5):** External bicep-band HR 185.85 average / 194 maximum in the HM; sustained final six km ~190.5 bpm at ~5:51/km. Working training thresholds not recalibrated; no interpretation as medical clearance.
+
 ## 3. Working Heart Rate and Effort Guide — November 14, 2026
 
 **Status:** Provisional coaching bands based on the athlete's breathing description and recorded runs. These are not directly measured lactate/ventilatory thresholds. Boundaries are approximate and require repeatable observations; do not equate Z5 automatically with VO2max intensity.
@@ -96,6 +98,7 @@
 
 | Distance / Effort | Time / Pace | Avg HR | Date | VDOT (Daniels) | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Half Marathon — New recorded PB (provisional chip)** | **2:05:20 provisional net (~5:56/km nominal HM)**; Zepp 21.13km / 2:10:13.84 (6:09/km displayed) | 185.85 BPM avg / 194 max (bicep-band TCX) | Dec 20, 2026 | Not recalibrated | Times Internet HM Bengaluru; 121m gain Strava, 159spm. Time discrepancy ~4:54 unverified; Zepp HM checkpoint 2:10:01. Watch-derived negative ~2:19; final 6km 35:08.54 @5:51/km, HR 190.52. New longest recorded activity (21.13km); post-race symptoms and subjective effort pending. See Dec 20 coaching log. |
 | **10K Official Race** | **1:00:02 (10.00km split)** / 1:02:34 (10.39km) (6:00/km split) | Avg 191 BPM (Max 201) | Sep 19, 2026 | **32.5** | 🏁 **OFFICIAL 10K PB.** Course included ~80m cumulative elevation gain, which likely imposed a modest metabolic cost; raw 1:00:02 understates flat capacity somewhat (magnitude uncertain). Splits: 6:09, 5:53, 5:50, 5:54, 5:59, 6:07, 6:14, 6:00, 6:12, and 5:43 final km kick. Zero walk breaks. |
 | **5K Time Trial — Current Recorded PB** | **26:45.64 lap-derived 5.00km (~5:21/km)**; 5.01km moving time 26:49 | Avg 190 BPM; peak not supplied | Nov 6, 2026 | — | Saket, Delhi; device-reported 0m gain. Exact laps 5:09.95, 5:17.04, 5:18.18, 5:33.39, 5:27.08. Positive split; very heavy breathing just after 3km was the reported limiter; calves felt good during the run. About 60s faster than Sep 9. Strava exact best-effort time not shown (banner reports 1:01 improvement); elapsed time unreported. |
 | **5K Previous Time Trial** | **27:46 (5:33/km)** | Avg 184 BPM (Max 195) | Sep 9, 2026 | **34.2** | Previous recorded 5K PB, superseded Nov 6. Pacing: 5:33, 5:34, 5:43, 5:28, 5:28. Maintained 166 SPM cadence. Diaphragm held with zero stitch using 3:2 breathing rhythm. |
@@ -103,11 +106,18 @@
 | **5K Previous Baseline** | 29:07 (5:49/km) | Avg 187 BPM | Aug 28, 2026 | 32.2 | Broke 30:00 barrier. Negative split: 6:05 opening to 5:06 final km. |
 | **3.5K Tempo** | 19:32 (5:35/km) | 185 BPM | Jul 17, 2026 | — | Hard sustained effort. |
 | **400m Interval (fastest)**| 1:51 (4:36/km) | Peak 182 | Jul 8, 2026 | — | 6x400m session rep. |
-| **17.03km Long Run — Current distance record** | **2:07:37.74 workout time (7:29/km watch)** | Avg 169 BPM (Max 192, Strava) | Nov 29, 2026 | — | 7km continuous controlled-hard block in 45:33.20 @6:30/km, HR ~184; brief recurrent medial right-calf discomfort and substantial late leg fatigue. Not a pain-free LSD or validated HM race-pace test; see coaching log. |
+| **17.03km Long Run — Previous distance record (superseded Dec 20 HM)** | **2:07:37.74 workout time (7:29/km watch)** | Avg 169 BPM (Max 192, Strava) | Nov 29, 2026 | — | 7km continuous controlled-hard block in 45:33.20 @6:30/km, HR ~184; brief recurrent medial right-calf discomfort and substantial late leg fatigue. Not a pain-free LSD or validated HM race-pace test; see coaching log. |
 | **16.0km Long Run (LSD)** | **2:20:29 (8:47/km)** | Avg 165 BPM (Max 188) | Oct 26, 2026 | ~30.0 | 🏁 **Previous longest run in macrocycle (superseded Nov 29).** 16.001 km continuous time-on-feet (140 mins). Negative split back half (Km 11–15: 42:24, 8:29/km, HR 175 avg). Stride capped at 0.75m avg (zero overstriding). Empirical sweat rate 770 ml/hr. Heavy kinetic chain fatigue post-run. |
 | **12.4km LSD** | 1:53:18 (9:08/km) | 147 BPM | Jul 12, 2026 | — | High aerobic discipline, but volume overreach (target was 8 km). |
 
-### Current Performance Update (November 6, 2026)
+### Current Performance Update (December 20, 2026)
+
+- **[FACT]** Half Marathon PB: **2:05:20 provisional official chip time**, 21.13km / 2:10:13.84 Zepp activity; timing discrepancy ~4:54 unresolved. For pace/HR comparisons use Zepp lap times and exclusive bicep-band TCX HR, not chip-derived pace paired with watch data.
+- **[FACT]** Bicep-band 7,319 samples mean **185.85bpm**, maximum **194bpm**; km 16–21 HR sample mean 190.52 at ~5:51/km. Approximate timestamp alignment; early/gap sample coverage incomplete. Compared with previously observed HRmax 206, mean 90.2%. Not a measured physiological threshold or medical clearance.
+- **[INFERENCE]** Markedly stronger prolonged-race performance compared with prior logged long runs. Stable cadence, strong negative split and no measured late pace collapse; pain-free tissue response remains unknown. Conditions, gradient, pacing and sensor differences prevent matched-condition causal comparisons.
+- **[ACTION]** Existing working HR/effort guide remains provisional and unchanged. Sub-2 HM is a credible future goal conditional on official timing, post-race recovery, ongoing consistency and validated progression. Await breathing/RPE/calf report before revising training targets.
+
+### Historical Performance Update (November 6, 2026)
 - **[FACT]** Current recorded 5K benchmark: **26:45.64 from five full-km laps**; full activity **5.01km / 26:49 moving**, **190bpm average**. Peak HR and elapsed time are unreported. Exact Strava best-effort time is not displayed.
 - **[FACT — athlete-reported]** Breathing became very heavy just after 3km and was the main limiter; calves felt good during the run. Post-run/next-morning response remains unconfirmed.
 - **[INFERENCE]** Stronger continuous short-distance performance than the September 27:46 benchmark; early pace likely contributed to the late slowdown. Numerical VDOT, lactate threshold and training zones are not recalibrated from these screenshots.
