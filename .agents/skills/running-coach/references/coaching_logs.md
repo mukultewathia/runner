@@ -6,7 +6,7 @@
 
 ### Date: December 21, 2026 — Morning after Bengaluru HM
 
-**[FACT — athlete report]** Both quads felt heavy and very sore. Very slight tightness in the left calf. Marked right calf tightness with pain while walking, localized to the mid-to-lower calf just below the main muscle belly. Athlete reports using a crepe bandage for compression and Volini for pain relief. No numerical pain score or diagnosis supplied.
+**[FACT — athlete report]** Both quads felt heavy and very sore. Very slight tightness in the left calf. Marked right calf tightness with pain while walking, localized to the mid-to-lower calf just below the main muscle belly. Athlete reports using a crepe bandage for compression and Volini for pain relief. Follow-up: right calf pain **7/10 when walking**. Athlete saw no swelling. Warmth and redness unconfirmed.
 
 **[ACTION]** Hold running and loaded calf work. Seek prompt clinical assessment for one-sided calf pain affecting walking. Reassess walking comfort before considering a return to running.
 
