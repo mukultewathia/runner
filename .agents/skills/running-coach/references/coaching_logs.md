@@ -4,6 +4,14 @@
 
 ---
 
+### Date: December 21, 2026 — Morning after Bengaluru HM
+
+**[FACT — athlete report]** Both quads felt heavy and very sore. Very slight tightness in the left calf. Marked right calf tightness with pain while walking, localized to the mid-to-lower calf just below the main muscle belly. Athlete reports using a crepe bandage for compression and Volini for pain relief. No numerical pain score or diagnosis supplied.
+
+**[ACTION]** Hold running and loaded calf work. Seek prompt clinical assessment for one-sided calf pain affecting walking. Reassess walking comfort before considering a return to running.
+
+---
+
 ### Date: December 20, 2026 — Times Internet Half Marathon Bengaluru (new HM benchmark)
 
 **[FACT — provisional certificate, Zepp/Strava screenshots, bicep-band TCX, athlete confirmation]** Official provisional net time **2:05:20** for HM category (5:56.4/km on nominal 21.0975km distance); 9:40 under revised 2:15 target and 4:40 under original 2:10 target, pending final timing. Zepp workout **21.13km / 2:10:13.84**, 6:09/km displayed (6:09.8/km calculated with displayed distance); GAP 6:09/km, HM checkpoint 2:10:01, cadence 159spm, estimated 2,080 kcal. Strava moving time 2:10:13, 6:10/km, 121m elevation gain, cloudy 18°C/90% humidity, wind 8.3km/h from E; ASICS Novablast 6, Amazfit T-Rex 3 Pro 48mm, 04:01 IST. Watch versus provisional chip difference 4:53.84; reason unverified. Maintain separate time metrics; do not derive training pace or physiological equivalence from provisional chip time until discrepancy resolved. This is the first recorded HM and new longest recorded run (previous 17.03km Nov 29).
