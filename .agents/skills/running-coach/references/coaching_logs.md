@@ -22,7 +22,23 @@
 
 ### Date: December 20, 2026 — Times Internet Half Marathon Bengaluru (new HM benchmark)
 
-**[FACT — provisional certificate, Zepp/Strava screenshots, bicep-band TCX, athlete confirmation]** Official provisional net time **2:05:20** for HM category (5:56.4/km on nominal 21.0975km distance); 9:40 under revised 2:15 target and 4:40 under original 2:10 target, pending final timing. Zepp workout **21.13km / 2:10:13.84**, 6:09/km displayed (6:09.8/km calculated with displayed distance); GAP 6:09/km, HM checkpoint 2:10:01, cadence 159spm, estimated 2,080 kcal. Strava moving time 2:10:13, 6:10/km, 121m elevation gain, cloudy 18°C/90% humidity, wind 8.3km/h from E; ASICS Novablast 6, Amazfit T-Rex 3 Pro 48mm, 04:01 IST. Watch versus provisional chip difference 4:53.84; reason unverified. Maintain separate time metrics; do not derive training pace or physiological equivalence from provisional chip time until discrepancy resolved. This is the first recorded HM and new longest recorded run (previous 17.03km Nov 29).
+**[FACT — provisional certificate, Zepp/Strava screenshots, bicep-band TCX, athlete confirmation]** Official provisional net time **2:05:20** for HM category (5:56.4/km on nominal 21.0975km distance); 9:40 under revised 2:15 target and 4:40 under original 2:10 target, pending final timing. Zepp workout **21.13km / 2:10:13.84**, 6:09/km displayed (6:09.8/km calculated with displayed distance); GAP 6:09/km, HM checkpoint 2:10:01, cadence 159spm, estimated 2,080 kcal. Strava moving time 2:10:13, 6:10/km, 121m elevation gain, cloudy 18°C/90% humidity, wind 8.3km/h from E; ASICS Novablast 6, Amazfit T-Rex 3 Pro 48mm, 04:01 IST. The watch included additional running after the mat (see Dec 24 review below). This is the first recorded HM and new longest recorded run (previous 17.03km Nov 29).
+
+**Dec 24, 2026 — GPX review of the Dec 20 race**
+
+The athlete confirmed continuing after the finish mat to complete 21.1 km on the watch and reported multiple route changes without seeing the final route. The watch ran 4:53.84 longer than the provisional chip time.
+
+| Zepp GPX measurement | Distance |
+| --- | ---: |
+| At 2:05:20 on the watch | 20.235 km |
+| Remaining track | 0.789 km |
+| Entire recording | 21.024 km |
+
+Summing horizontal distances between 7,813 successive Zepp track points gives ~106 m less than the displayed 21.13 km. The 20 km split (2:03:34) and km 21 pace put the watch near 20.30 km at 2:05:20. Both calculations use the same device. If the chip and watch started together, the timed section appears roughly 0.8 km short. The GPX has no timing-mat marker, and GPS error and start offset limit precision. The course length remains unverified.
+
+**Training decision** — Use the Zepp HM checkpoint of **2:10:01** (~6:10/km), with 2:10–2:11 as a working range. Keep 2:05:20 as the provisional event result. Count the 21.13 km activity once, including the extra running.
+
+![Zepp route and finish-area detail](Zepp-HM-route.png)
 
 **HR source hierarchy (athlete explicitly confirmed):** Use `exercise_tcx_file.tcx` exclusively for HR; it is from the external bicep band, not Zepp wrist sensor. 7,319 samples; min/mean/median/max 148/185.846/186/194 bpm. Average 90.2% and peak 94.2% of historical observed HRmax 206 (not a prescribed target or medical clearance). Zepp/Strava only for non-HR metrics. No GPS distance, pace, calorie or workout-duration values from TCX used. HR sample timestamp alignment assumes TCX activity ID 04:01:00 IST and Zepp displayed 04:01 activity start refer to same wall clock. First sample 04:03:29; last 06:11:59; gaps present, particularly km 1–3 and 13. Lap HR metrics are approximate timestamp-aligned sample statistics, not time-weighted exact chip splits. Sample counts by Zepp zone cutoffs applied to bicep HR: 663 at >=192 (9.06%), 6,581 at 175–191 (89.92%), 73 at 163–174 (1.00%), 2 below 163 (0.03%); these are percentages of samples, not exact zone durations or current physiological training zones. Bicep optical measurement is preferable to wrist in this comparison but not infallible.
 
