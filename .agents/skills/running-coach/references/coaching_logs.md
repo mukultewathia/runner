@@ -4,6 +4,14 @@
 
 ---
 
+### Date: December 23, 2026 — Three days after Bengaluru HM
+
+**[FACT — athlete report]** Right calf pain while walking fell from 7/10 on Dec 21 to **3–4/10** today. Normal stride and no pain at rest. Soreness began the morning after the race and now affects much of the right calf. It eases after a few minutes of walking but persists. No new swelling, warmth, skin colour change, chest pain or sudden breathlessness reported. No clinical assessment yet.
+
+**[ACTION]** Seek assessment today for persistent one-sided calf pain. Keep running, heavy leg work and loaded calf exercises on hold. Limit walking to comfortable daily activity. Reassess after clinical review and recovery of pain-free brisk walking, strength and mobility.
+
+---
+
 ### Date: December 21, 2026 — Morning after Bengaluru HM
 
 **[FACT — athlete report]** Both quads felt heavy and very sore. Very slight tightness in the left calf. Marked right calf tightness with pain while walking, localized to the mid-to-lower calf just below the main muscle belly. Athlete reports using a crepe bandage for compression and Volini for pain relief. Follow-up: right calf pain **7/10 when walking**. Athlete saw no swelling. Warmth and redness unconfirmed.
