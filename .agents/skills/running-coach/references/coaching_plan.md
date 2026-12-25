@@ -4,13 +4,15 @@
 
 ---
 
-## Current status — December 23, 2026 — Post-race recovery
+## Current status — December 25, 2026 — Post-race recovery
 
 **[FACT]** Times Internet Bengaluru HM completed. Provisional official net time **2:05:20**, under both revised 2:15 and original 2:10 goals; watch activity **21.13km / 2:10:13.84** (6:09/km displayed), Zepp HM checkpoint 2:10:01. The athlete continued running after the finish mat. Use the watch checkpoint of 2:10:01 (~6:10/km) for training. Keep the chip result provisional because the timed distance is uncertain. HR from external bicep-band TCX only: 185.85 avg / 194 max bpm. Final 6km 35:08.54 at ~5:51/km, sample HR ~190.5 bpm. Race is logged in Week 22 (Dec 20–26), following 12.34km logged in Dec 13–19; longest previous logged run 17.03km on Nov 29. Dec 21 AM: heavy, very sore quads bilaterally, minimal left calf tightness and marked right mid-to-lower calf tightness with 7/10 pain when walking and no visible swelling reported. Race RPE, breathing and fueling remain pending.
 
 **[FACT]** Dec 23 — Right calf pain is down to 3–4/10 while walking. Normal stride, no pain at rest. Discomfort eases with walking but persists. Clinical assessment pending.
 
-**[ACTION]** **Week 22: Running on hold.** Seek prompt clinical assessment for right calf pain while walking. Avoid running, heavy leg work and loaded calf exercises. Reconsider easy running only after assessment and restoration of pain-free walking and normal function. No mileage target.
+**[FACT]** Dec 25 — Right calf pain is 0/10 on normal walking. No discomfort, swelling, redness or unusual warmth reported. Clinical review status unconfirmed.
+
+**[ACTION]** **Week 22: Walking first.** If still symptom-free on Dec 26, walk on flat ground for up to 30 minutes, gradually increasing to a brisk pace. Stop for pain or altered gait. Check the next morning for any return of symptoms. Given the recurrence, recommend a sports physio review before running. Resume with easy walk–jog intervals only once brisk walking is pain-free without swelling, calf strength and ankle mobility have recovered, and symptoms stay absent the following morning. No mileage target.
 
 **[NEXT GOAL]** Sub-2:00 HM (~5:41/km) credible future milestone; verify final chip timing, establish symptom-free consistency and demonstrate repeatable race-specific endurance before selecting a date or training pace. Maintain user's 2027 interest in improving 5K/10K performance before a later HM, without rushing marathon progression. Prior target probability estimates, pre-race taper and prospective race decisions below are retained for historical context, not current instructions.
 
