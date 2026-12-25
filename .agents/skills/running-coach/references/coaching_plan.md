@@ -10,9 +10,9 @@
 
 **[FACT]** Dec 23 — Right calf pain is down to 3–4/10 while walking. Normal stride, no pain at rest. Discomfort eases with walking but persists. Clinical assessment pending.
 
-**[FACT]** Dec 25 — Right calf pain is 0/10 on normal walking. No discomfort, swelling, redness or unusual warmth reported. Clinical review status unconfirmed.
+**[FACT]** Dec 25 — Right calf pain is 0/10 on normal walking. Completed a pain-free 5 km recovery walk. No discomfort, swelling, redness or unusual warmth reported. Clinical review status unconfirmed.
 
-**[ACTION]** **Week 22: Walking first.** If still symptom-free on Dec 26, walk on flat ground for up to 30 minutes, gradually increasing to a brisk pace. Stop for pain or altered gait. Check the next morning for any return of symptoms. Given the recurrence, recommend a sports physio review before running. Resume with easy walk–jog intervals only once brisk walking is pain-free without swelling, calf strength and ankle mobility have recovered, and symptoms stay absent the following morning. No mileage target.
+**[ACTION]** **Week 22: Walking first.** On Dec 26, check the first steps and stairs for delayed pain or tightness after the 5 km walk. Keep activity easy. No repeat distance test needed. Given the recurrence, recommend a sports physio review before running. Resume with easy walk–jog intervals only once brisk walking is pain-free without swelling, calf strength and ankle mobility have recovered, and symptoms stay absent the following morning. No mileage target.
 
 **[NEXT GOAL]** Sub-2:00 HM (~5:41/km) credible future milestone; verify final chip timing, establish symptom-free consistency and demonstrate repeatable race-specific endurance before selecting a date or training pace. Maintain user's 2027 interest in improving 5K/10K performance before a later HM, without rushing marathon progression. Prior target probability estimates, pre-race taper and prospective race decisions below are retained for historical context, not current instructions.
 

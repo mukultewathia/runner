@@ -6,11 +6,11 @@
 
 ### Date: December 25, 2026 — Five days after Bengaluru HM
 
-**[FACT — athlete report]** Right calf pain during normal walking is **0/10**, down from 7/10 on Dec 21 and 3–4/10 on Dec 23. Walking feels completely normal. No discomfort, swelling, redness or unusual warmth reported.
+**[FACT — athlete report]** Right calf pain during normal walking is **0/10**, down from 7/10 on Dec 21 and 3–4/10 on Dec 23. Completed a **5 km walk without pain**. Pace and duration were not reported. No discomfort, swelling, redness or unusual warmth reported.
 
 **[COACH]** This is the first pain-free walking update since the race. Calf strength, ankle mobility and tolerance of running remain unverified. Clinical review status was not provided.
 
-**[ACTION]** If still symptom-free on Dec 26, start with an easy walk on flat ground and build to a brisk pace for up to 30 minutes total. Stop if discomfort or a limp develops. Check again the next morning. Given the recurrent right calf symptoms, recommend a sports physio review before resuming running.
+**[ACTION]** No additional test walk needed. On Dec 26, check for pain or tightness on the first steps and stairs. Keep activity easy and defer running if symptoms return. Given the recurrent right calf symptoms, recommend a sports physio review before resuming running.
 
 ---
 
